@@ -1,0 +1,5617 @@
+[
+{
+  "model": "auth.user",
+  "pk": 1,
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$Lu2H5W6wcOhU2shGIkp1ED$TljVqAXl25x0qUsuo4Fs2h0EcQ2Og8a1U8YDdlvrKa4=",
+    "last_login": "2026-12-14T15:46:17.593Z",
+    "is_superuser": false,
+    "username": "areesha_fatima",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-11-22T11:36:44.462Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 2,
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$xnG20Dq6ayaFUzzvBBxsiC$ZmWeeY4frbO1AU1HLj5dQeS4+FAzVlgRUloAoH8nhBM=",
+    "last_login": "2026-12-14T15:16:01.111Z",
+    "is_superuser": true,
+    "username": "Admin-Areesha",
+    "first_name": "",
+    "last_name": "",
+    "email": "admin_areesha@gmail.com",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-11-26T05:03:50.104Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "wardrobe.category",
+  "pk": 1,
+  "fields": {
+    "name": "Shirt",
+    "slot": "top",
+    "formality": 3
+  }
+},
+{
+  "model": "wardrobe.category",
+  "pk": 2,
+  "fields": {
+    "name": "T-Shirt",
+    "slot": "top",
+    "formality": 1
+  }
+},
+{
+  "model": "wardrobe.category",
+  "pk": 3,
+  "fields": {
+    "name": "Kurta",
+    "slot": "top",
+    "formality": 3
+  }
+},
+{
+  "model": "wardrobe.category",
+  "pk": 4,
+  "fields": {
+    "name": "Blouse",
+    "slot": "top",
+    "formality": 3
+  }
+},
+{
+  "model": "wardrobe.category",
+  "pk": 5,
+  "fields": {
+    "name": "Trouser",
+    "slot": "bottom",
+    "formality": 3
+  }
+},
+{
+  "model": "wardrobe.category",
+  "pk": 6,
+  "fields": {
+    "name": "Jeans",
+    "slot": "bottom",
+    "formality": 1
+  }
+},
+{
+  "model": "wardrobe.category",
+  "pk": 7,
+  "fields": {
+    "name": "Skirt",
+    "slot": "bottom",
+    "formality": 2
+  }
+},
+{
+  "model": "wardrobe.category",
+  "pk": 8,
+  "fields": {
+    "name": "Shalwar",
+    "slot": "bottom",
+    "formality": 3
+  }
+},
+{
+  "model": "wardrobe.category",
+  "pk": 9,
+  "fields": {
+    "name": "Dress",
+    "slot": "dress",
+    "formality": 4
+  }
+},
+{
+  "model": "wardrobe.category",
+  "pk": 10,
+  "fields": {
+    "name": "Abaya",
+    "slot": "dress",
+    "formality": 4
+  }
+},
+{
+  "model": "wardrobe.category",
+  "pk": 11,
+  "fields": {
+    "name": "Jacket",
+    "slot": "outer",
+    "formality": 2
+  }
+},
+{
+  "model": "wardrobe.category",
+  "pk": 12,
+  "fields": {
+    "name": "Coat",
+    "slot": "outer",
+    "formality": 4
+  }
+},
+{
+  "model": "wardrobe.category",
+  "pk": 13,
+  "fields": {
+    "name": "Heels",
+    "slot": "shoes",
+    "formality": 4
+  }
+},
+{
+  "model": "wardrobe.category",
+  "pk": 14,
+  "fields": {
+    "name": "Sandals",
+    "slot": "shoes",
+    "formality": 2
+  }
+},
+{
+  "model": "wardrobe.category",
+  "pk": 15,
+  "fields": {
+    "name": "Sneakers",
+    "slot": "shoes",
+    "formality": 1
+  }
+},
+{
+  "model": "wardrobe.category",
+  "pk": 16,
+  "fields": {
+    "name": "Handbag",
+    "slot": "bag",
+    "formality": 3
+  }
+},
+{
+  "model": "wardrobe.category",
+  "pk": 17,
+  "fields": {
+    "name": "Backpack",
+    "slot": "bag",
+    "formality": 1
+  }
+},
+{
+  "model": "wardrobe.category",
+  "pk": 18,
+  "fields": {
+    "name": "Watch",
+    "slot": "accessory",
+    "formality": 3
+  }
+},
+{
+  "model": "wardrobe.category",
+  "pk": 19,
+  "fields": {
+    "name": "Jewellery",
+    "slot": "accessory",
+    "formality": 4
+  }
+},
+{
+  "model": "wardrobe.category",
+  "pk": 20,
+  "fields": {
+    "name": "Sunglasses",
+    "slot": "accessory",
+    "formality": 1
+  }
+},
+{
+  "model": "wardrobe.category",
+  "pk": 21,
+  "fields": {
+    "name": "Hijab",
+    "slot": "hijab",
+    "formality": 3
+  }
+},
+{
+  "model": "wardrobe.category",
+  "pk": 22,
+  "fields": {
+    "name": "Dupatta",
+    "slot": "hijab",
+    "formality": 3
+  }
+},
+{
+  "model": "wardrobe.category",
+  "pk": 23,
+  "fields": {
+    "name": "Cap",
+    "slot": "accessory",
+    "formality": 1
+  }
+},
+{
+  "model": "wardrobe.category",
+  "pk": 24,
+  "fields": {
+    "name": "Bracelet",
+    "slot": "accessory",
+    "formality": 3
+  }
+},
+{
+  "model": "wardrobe.category",
+  "pk": 25,
+  "fields": {
+    "name": "Necklace",
+    "slot": "accessory",
+    "formality": 4
+  }
+},
+{
+  "model": "wardrobe.category",
+  "pk": 26,
+  "fields": {
+    "name": "Earrings",
+    "slot": "accessory",
+    "formality": 4
+  }
+},
+{
+  "model": "wardrobe.category",
+  "pk": 27,
+  "fields": {
+    "name": "Ring",
+    "slot": "accessory",
+    "formality": 3
+  }
+},
+{
+  "model": "wardrobe.category",
+  "pk": 28,
+  "fields": {
+    "name": "Belt",
+    "slot": "accessory",
+    "formality": 3
+  }
+},
+{
+  "model": "wardrobe.category",
+  "pk": 29,
+  "fields": {
+    "name": "Unsorted",
+    "slot": "none",
+    "formality": 3
+  }
+},
+{
+  "model": "wardrobe.occasion",
+  "pk": 1,
+  "fields": {
+    "name": "University",
+    "formality": 2,
+    "keywords": "university,uni,class,college,campus"
+  }
+},
+{
+  "model": "wardrobe.occasion",
+  "pk": 2,
+  "fields": {
+    "name": "Casual",
+    "formality": 1,
+    "keywords": "casual,outing,simple,daily,walk,shopping"
+  }
+},
+{
+  "model": "wardrobe.occasion",
+  "pk": 3,
+  "fields": {
+    "name": "Party",
+    "formality": 4,
+    "keywords": "party,dinner,birthday,night"
+  }
+},
+{
+  "model": "wardrobe.occasion",
+  "pk": 4,
+  "fields": {
+    "name": "Wedding",
+    "formality": 5,
+    "keywords": "wedding,shaadi,mehndi,barat,walima"
+  }
+},
+{
+  "model": "wardrobe.occasion",
+  "pk": 5,
+  "fields": {
+    "name": "Interview",
+    "formality": 4,
+    "keywords": "interview,job,office,work"
+  }
+},
+{
+  "model": "wardrobe.occasion",
+  "pk": 6,
+  "fields": {
+    "name": "Formal",
+    "formality": 5,
+    "keywords": "formal,meeting,presentation,seminar"
+  }
+},
+{
+  "model": "wardrobe.colorrule",
+  "pk": 1,
+  "fields": {
+    "family_a": "navy",
+    "family_b": "beige",
+    "score": 95
+  }
+},
+{
+  "model": "wardrobe.colorrule",
+  "pk": 2,
+  "fields": {
+    "family_a": "black",
+    "family_b": "white",
+    "score": 95
+  }
+},
+{
+  "model": "wardrobe.colorrule",
+  "pk": 3,
+  "fields": {
+    "family_a": "red",
+    "family_b": "black",
+    "score": 92
+  }
+},
+{
+  "model": "wardrobe.colorrule",
+  "pk": 4,
+  "fields": {
+    "family_a": "red",
+    "family_b": "white",
+    "score": 88
+  }
+},
+{
+  "model": "wardrobe.colorrule",
+  "pk": 5,
+  "fields": {
+    "family_a": "blue",
+    "family_b": "beige",
+    "score": 90
+  }
+},
+{
+  "model": "wardrobe.colorrule",
+  "pk": 6,
+  "fields": {
+    "family_a": "green",
+    "family_b": "beige",
+    "score": 88
+  }
+},
+{
+  "model": "wardrobe.colorrule",
+  "pk": 7,
+  "fields": {
+    "family_a": "pink",
+    "family_b": "grey",
+    "score": 88
+  }
+},
+{
+  "model": "wardrobe.colorrule",
+  "pk": 8,
+  "fields": {
+    "family_a": "purple",
+    "family_b": "grey",
+    "score": 85
+  }
+},
+{
+  "model": "wardrobe.colorrule",
+  "pk": 9,
+  "fields": {
+    "family_a": "yellow",
+    "family_b": "navy",
+    "score": 88
+  }
+},
+{
+  "model": "wardrobe.colorrule",
+  "pk": 10,
+  "fields": {
+    "family_a": "brown",
+    "family_b": "beige",
+    "score": 92
+  }
+},
+{
+  "model": "wardrobe.colorrule",
+  "pk": 11,
+  "fields": {
+    "family_a": "orange",
+    "family_b": "blue",
+    "score": 80
+  }
+},
+{
+  "model": "wardrobe.colorrule",
+  "pk": 12,
+  "fields": {
+    "family_a": "red",
+    "family_b": "green",
+    "score": 35
+  }
+},
+{
+  "model": "wardrobe.colorrule",
+  "pk": 13,
+  "fields": {
+    "family_a": "pink",
+    "family_b": "orange",
+    "score": 35
+  }
+},
+{
+  "model": "wardrobe.colorrule",
+  "pk": 14,
+  "fields": {
+    "family_a": "red",
+    "family_b": "pink",
+    "score": 45
+  }
+},
+{
+  "model": "wardrobe.colorrule",
+  "pk": 15,
+  "fields": {
+    "family_a": "purple",
+    "family_b": "orange",
+    "score": 40
+  }
+},
+{
+  "model": "wardrobe.colorrule",
+  "pk": 16,
+  "fields": {
+    "family_a": "green",
+    "family_b": "blue",
+    "score": 55
+  }
+},
+{
+  "model": "wardrobe.colorrule",
+  "pk": 17,
+  "fields": {
+    "family_a": "yellow",
+    "family_b": "purple",
+    "score": 70
+  }
+},
+{
+  "model": "wardrobe.colorrule",
+  "pk": 18,
+  "fields": {
+    "family_a": "red",
+    "family_b": "navy",
+    "score": 70
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 72,
+  "fields": {
+    "user": 1,
+    "name": "Chunkey bangles",
+    "category": 24,
+    "image": "items/1_Chunkey_bangles_DK44F5r.jpg",
+    "color_hex": "#251d16",
+    "color_family": "brown",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 3,
+    "date_added": "2026-11-22T13:00:27.371Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 73,
+  "fields": {
+    "user": 1,
+    "name": "Black glasses",
+    "category": 20,
+    "image": "items/1_Black_glasses_TlL0668.jpg",
+    "color_hex": "#040505",
+    "color_family": "black",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 4,
+    "date_added": "2026-11-22T13:00:27.457Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 74,
+  "fields": {
+    "user": 1,
+    "name": "Golden cuff",
+    "category": 19,
+    "image": "items/1_Golden_cuff_w4NI7mP.jpg",
+    "color_hex": "#c3a26d",
+    "color_family": "yellow",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 3,
+    "date_added": "2026-11-22T13:00:27.562Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 75,
+  "fields": {
+    "user": 1,
+    "name": "Black chain cap",
+    "category": 23,
+    "image": "items/1_Black_chain_cap_gjtbcbn.jpg",
+    "color_hex": "#1a191d",
+    "color_family": "black",
+    "pattern": "plain",
+    "season": "winter",
+    "formality": 4,
+    "date_added": "2026-11-22T13:00:27.815Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 76,
+  "fields": {
+    "user": 1,
+    "name": "Golden necklace",
+    "category": 25,
+    "image": "items/1_Golden_necklace_tDYpEhV.jpg",
+    "color_hex": "#dfd0b0",
+    "color_family": "beige",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 3,
+    "date_added": "2026-11-22T13:00:27.943Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 77,
+  "fields": {
+    "user": 1,
+    "name": "Silver layer chain",
+    "category": 25,
+    "image": "items/1_Silver_layer_chain_BNQUzfG.jpg",
+    "color_hex": "#a3a4a2",
+    "color_family": "white",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 2,
+    "date_added": "2026-11-22T13:00:28.131Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 78,
+  "fields": {
+    "user": 1,
+    "name": "Floral earings",
+    "category": 27,
+    "image": "items/1_Floral_earings_op7wwQY.jpg",
+    "color_hex": "#c2bcb6",
+    "color_family": "grey",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 3,
+    "date_added": "2026-11-22T13:00:28.394Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 79,
+  "fields": {
+    "user": 1,
+    "name": "Viral tulip bracelet",
+    "category": 24,
+    "image": "items/1_Viral_tulip_bracelet_qi600mO.jpg",
+    "color_hex": "#7c7672",
+    "color_family": "grey",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 3,
+    "date_added": "2026-11-22T13:00:28.645Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 80,
+  "fields": {
+    "user": 1,
+    "name": "Brown beige cap",
+    "category": 23,
+    "image": "items/1_Brown_beige_cap_CUpBzkL.jpg",
+    "color_hex": "#33221c",
+    "color_family": "brown",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 3,
+    "date_added": "2026-11-22T13:00:28.813Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 81,
+  "fields": {
+    "user": 1,
+    "name": "Golden and brown watch",
+    "category": 18,
+    "image": "items/1_Golden_and_brown_wat_65uy8dj.jpg",
+    "color_hex": "#dacbb3",
+    "color_family": "beige",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 3,
+    "date_added": "2026-11-22T13:00:28.957Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 82,
+  "fields": {
+    "user": 1,
+    "name": "Yellow flat shoes",
+    "category": 15,
+    "image": "items/1_Yellow_flat_shoes_E07dLKF.jpg",
+    "color_hex": "#e9e8e2",
+    "color_family": "yellow",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 2,
+    "date_added": "2026-11-22T13:00:29.252Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 112,
+  "fields": {
+    "user": 1,
+    "name": "Crochet bag",
+    "category": 16,
+    "image": "items/1_Crochet_bag_roGuRRG.jpg",
+    "color_hex": "#fdfdfd",
+    "color_family": "white",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 3,
+    "date_added": "2026-11-22T13:00:33.534Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 114,
+  "fields": {
+    "user": 1,
+    "name": "White bag",
+    "category": 16,
+    "image": "items/1_White_bag_KzTw56x.jpg",
+    "color_hex": "#d3c8b9",
+    "color_family": "white",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 3,
+    "date_added": "2026-11-22T13:00:33.715Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 115,
+  "fields": {
+    "user": 1,
+    "name": "Brown tote bag",
+    "category": 16,
+    "image": "items/1_Brown_tote_bag_ulbFAth.jpg",
+    "color_hex": "#593e39",
+    "color_family": "brown",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 3,
+    "date_added": "2026-11-22T13:00:33.895Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 119,
+  "fields": {
+    "user": 1,
+    "name": "Brown sag bag",
+    "category": 16,
+    "image": "items/1_Brown_sag_bag_FP8DPoH.jpg",
+    "color_hex": "#3f3535",
+    "color_family": "black",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 3,
+    "date_added": "2026-11-22T13:00:34.296Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 121,
+  "fields": {
+    "user": 1,
+    "name": "Red Cherry Bag",
+    "category": 16,
+    "image": "items/1_Red_Cherry_Bag_8miQTfA.jpg",
+    "color_hex": "#c0b39e",
+    "color_family": "red",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 3,
+    "date_added": "2026-11-22T13:00:34.552Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 123,
+  "fields": {
+    "user": 1,
+    "name": "White lace pumps",
+    "category": 14,
+    "image": "items/1_White_lace_pumps_7yJfBpf.jpg",
+    "color_hex": "#c1b7aa",
+    "color_family": "white",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 2,
+    "date_added": "2026-11-22T13:00:34.743Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 125,
+  "fields": {
+    "user": 1,
+    "name": "Brown loafers",
+    "category": 15,
+    "image": "items/1_Brown_loafers_3TNFL3r.jpg",
+    "color_hex": "#fafafa",
+    "color_family": "brown",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 3,
+    "date_added": "2026-11-22T13:00:34.917Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 126,
+  "fields": {
+    "user": 1,
+    "name": "Wine red heels",
+    "category": 13,
+    "image": "items/1_Wine_red_heels_NEJBUxD.jpg",
+    "color_hex": "#2d1213",
+    "color_family": "red",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 3,
+    "date_added": "2026-11-22T13:00:35.149Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 128,
+  "fields": {
+    "user": 1,
+    "name": "White Bow heels",
+    "category": 13,
+    "image": "items/1_White_Bow_heels_s1Z8774.jpg",
+    "color_hex": "#9c8c7d",
+    "color_family": "white",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 4,
+    "date_added": "2026-11-22T13:00:35.333Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 130,
+  "fields": {
+    "user": 1,
+    "name": "Brown shoes",
+    "category": 15,
+    "image": "items/1_Brown_shoes_uqoAutI.jpg",
+    "color_hex": "#291b1a",
+    "color_family": "brown",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 2,
+    "date_added": "2026-11-22T13:00:35.490Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 132,
+  "fields": {
+    "user": 1,
+    "name": "Skin shoes",
+    "category": 15,
+    "image": "items/1_Skin_shoes_RbvEPSZ.jpg",
+    "color_hex": "#76746e",
+    "color_family": "beige",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 2,
+    "date_added": "2026-11-22T13:00:35.731Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 134,
+  "fields": {
+    "user": 1,
+    "name": "Black and white sneakers",
+    "category": 15,
+    "image": "items/1_Black_and_white_snea_Tsg5Poy.jpg",
+    "color_hex": "#dddad5",
+    "color_family": "black",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 2,
+    "date_added": "2026-11-22T13:00:36.002Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 135,
+  "fields": {
+    "user": 1,
+    "name": "Classic Black Chiffon Hijab",
+    "category": 21,
+    "image": "items/1_Classic_Black_Chiffo_NC86tM4.jpg",
+    "color_hex": "#101010",
+    "color_family": "black",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 3,
+    "date_added": "2026-11-22T13:00:36.092Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 136,
+  "fields": {
+    "user": 1,
+    "name": "Chunkey sandals",
+    "category": 14,
+    "image": "items/1_Chunkey_sandals_OqPovpB.jpg",
+    "color_hex": "#2a292d",
+    "color_family": "black",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 3,
+    "date_added": "2026-11-22T13:00:36.128Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 137,
+  "fields": {
+    "user": 1,
+    "name": "Black ankle boots",
+    "category": 15,
+    "image": "items/1_Black_ankle_boots_UJGrWua.jpg",
+    "color_hex": "#141413",
+    "color_family": "black",
+    "pattern": "plain",
+    "season": "winter",
+    "formality": 4,
+    "date_added": "2026-11-22T13:00:36.302Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 140,
+  "fields": {
+    "user": 1,
+    "name": "Black heels",
+    "category": 13,
+    "image": "items/1_Black_heels_BfLgsTy.jpg",
+    "color_hex": "#121110",
+    "color_family": "black",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 3,
+    "date_added": "2026-11-22T13:00:36.532Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 142,
+  "fields": {
+    "user": 1,
+    "name": "Black coat",
+    "category": 12,
+    "image": "items/1_Black_coat_3jwix1X.jpg",
+    "color_hex": "#171717",
+    "color_family": "black",
+    "pattern": "plain",
+    "season": "winter",
+    "formality": 4,
+    "date_added": "2026-11-22T13:00:36.789Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 144,
+  "fields": {
+    "user": 1,
+    "name": "White long coat",
+    "category": 12,
+    "image": "items/1_White_long_coat_ECO48Ip.jpg",
+    "color_hex": "#dad5c7",
+    "color_family": "white",
+    "pattern": "plain",
+    "season": "winter",
+    "formality": 4,
+    "date_added": "2026-11-22T13:00:36.918Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 145,
+  "fields": {
+    "user": 1,
+    "name": "Beige long coat",
+    "category": 12,
+    "image": "items/1_Beige_long_coat_gndjwxy.jpg",
+    "color_hex": "#a48766",
+    "color_family": "beige",
+    "pattern": "plain",
+    "season": "winter",
+    "formality": 4,
+    "date_added": "2026-11-22T13:00:37.110Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 148,
+  "fields": {
+    "user": 1,
+    "name": "black vintage coat",
+    "category": 12,
+    "image": "items/1_black_vintage_coat_6s7hQFm.jpg",
+    "color_hex": "#242424",
+    "color_family": "black",
+    "pattern": "plain",
+    "season": "winter",
+    "formality": 3,
+    "date_added": "2026-11-22T13:00:37.337Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 149,
+  "fields": {
+    "user": 1,
+    "name": "Puffer skin jacket",
+    "category": 11,
+    "image": "items/1_Puffer_skin_jacket_v81zm4q.jpg",
+    "color_hex": "#a18e7f",
+    "color_family": "beige",
+    "pattern": "plain",
+    "season": "winter",
+    "formality": 2,
+    "date_added": "2026-11-22T13:00:37.570Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 152,
+  "fields": {
+    "user": 1,
+    "name": "Leather jacket",
+    "category": 11,
+    "image": "items/1_Leather_jacket_9hNsXXg.jpg",
+    "color_hex": "#100f10",
+    "color_family": "black",
+    "pattern": "plain",
+    "season": "winter",
+    "formality": 2,
+    "date_added": "2026-11-22T13:00:37.833Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 154,
+  "fields": {
+    "user": 1,
+    "name": "Pink dubai abaya",
+    "category": 10,
+    "image": "items/1_Pink_dubai_abaya_bMwxIq0.jpg",
+    "color_hex": "#946c63",
+    "color_family": "pink",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 3,
+    "date_added": "2026-11-22T13:00:38.048Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 156,
+  "fields": {
+    "user": 1,
+    "name": "Pink abaya with inner",
+    "category": 10,
+    "image": "items/1_Pink_abaya_with_inne_rQZB7sa.jpg",
+    "color_hex": "#c5b1a7",
+    "color_family": "beige",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 3,
+    "date_added": "2026-11-22T13:00:38.294Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 158,
+  "fields": {
+    "user": 1,
+    "name": "Beige kaftan abaya",
+    "category": 10,
+    "image": "items/1_Beige_kaftan_abaya_gNeXJPd.jpg",
+    "color_hex": "#debca3",
+    "color_family": "beige",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 3,
+    "date_added": "2026-11-22T13:00:38.504Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 160,
+  "fields": {
+    "user": 1,
+    "name": "purple gem abaya",
+    "category": 10,
+    "image": "items/1_purple_gem_abaya_OCYj6Gy.jpg",
+    "color_hex": "#291828",
+    "color_family": "purple",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 4,
+    "date_added": "2026-11-22T13:00:38.735Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 162,
+  "fields": {
+    "user": 1,
+    "name": "brown abaya",
+    "category": 10,
+    "image": "items/1_brown_abaya_QQ2Z5XV.jpg",
+    "color_hex": "#56453e",
+    "color_family": "brown",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 4,
+    "date_added": "2026-11-22T13:00:38.965Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 163,
+  "fields": {
+    "user": 1,
+    "name": "silk pink hijab",
+    "category": 21,
+    "image": "items/1_silk_pink_hijab_ZwD9LXe.jpg",
+    "color_hex": "#fefefe",
+    "color_family": "pink",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 3,
+    "date_added": "2026-11-22T13:00:39.213Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 166,
+  "fields": {
+    "user": 1,
+    "name": "Classic Black Chiffon Hijab",
+    "category": 21,
+    "image": "items/1_Classic_Black_Chiffo_Jf140nF.jpg",
+    "color_hex": "#101010",
+    "color_family": "black",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 3,
+    "date_added": "2026-11-22T13:00:39.496Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 168,
+  "fields": {
+    "user": 1,
+    "name": "Pink chiffon hijab",
+    "category": 21,
+    "image": "items/1_Pink_chiffon_hijab_J9TdN4W.jpg",
+    "color_hex": "#eba1a7",
+    "color_family": "pink",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 3,
+    "date_added": "2026-11-22T13:00:39.751Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 170,
+  "fields": {
+    "user": 1,
+    "name": "peach hijab",
+    "category": 21,
+    "image": "items/1_peach_hijab_6Kq3Bhk.jpg",
+    "color_hex": "#f09e8b",
+    "color_family": "pink",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 3,
+    "date_added": "2026-11-22T13:00:39.974Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 173,
+  "fields": {
+    "user": 1,
+    "name": "leopard neck scarf",
+    "category": 21,
+    "image": "items/1_leopard_neck_scarf_MKSdAh2.jpg",
+    "color_hex": "#493c35",
+    "color_family": "brown",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 3,
+    "date_added": "2026-11-22T13:00:40.271Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 175,
+  "fields": {
+    "user": 1,
+    "name": "green mufler",
+    "category": 22,
+    "image": "items/1_green_mufler_FwD91NQ.jpg",
+    "color_hex": "#3d4631",
+    "color_family": "green",
+    "pattern": "plain",
+    "season": "winter",
+    "formality": 3,
+    "date_added": "2026-11-22T13:00:40.564Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 177,
+  "fields": {
+    "user": 1,
+    "name": "red pashmina",
+    "category": 22,
+    "image": "items/1_red_pashmina_aVegd1E.jpg",
+    "color_hex": "#734132",
+    "color_family": "red",
+    "pattern": "plain",
+    "season": "winter",
+    "formality": 3,
+    "date_added": "2026-11-22T13:00:40.860Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 178,
+  "fields": {
+    "user": 1,
+    "name": "Brown Off-Shoulder Top",
+    "category": 1,
+    "image": "items/1_Brown_Off-Shoulder_T_DfL7Hl3.jpg",
+    "color_hex": "#39251e",
+    "color_family": "brown",
+    "pattern": "plain",
+    "season": "winter",
+    "formality": 1,
+    "date_added": "2026-11-22T13:00:40.918Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 179,
+  "fields": {
+    "user": 1,
+    "name": "baby pink trouser",
+    "category": 5,
+    "image": "items/1_baby_pink_trouser_x8dL86H.jpg",
+    "color_hex": "#eeced4",
+    "color_family": "pink",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 3,
+    "date_added": "2026-11-22T13:00:41.151Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 180,
+  "fields": {
+    "user": 1,
+    "name": "white trouser",
+    "category": 5,
+    "image": "items/1_white_trouser_lyaDgNd.jpg",
+    "color_hex": "#c4bcaa",
+    "color_family": "white",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 3,
+    "date_added": "2026-11-22T13:00:41.335Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 181,
+  "fields": {
+    "user": 1,
+    "name": "green printed kurti",
+    "category": 1,
+    "image": "items/1_green_printed_kurti_6OEsIvL.jpg",
+    "color_hex": "#54552f",
+    "color_family": "green",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 2,
+    "date_added": "2026-11-22T13:00:41.551Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 182,
+  "fields": {
+    "user": 1,
+    "name": "blue sunflower kurti",
+    "category": 1,
+    "image": "items/1_blue_sunflower_kurti_N6NldqY.jpg",
+    "color_hex": "#9ecce2",
+    "color_family": "blue",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 1,
+    "date_added": "2026-11-22T13:00:41.824Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 183,
+  "fields": {
+    "user": 1,
+    "name": "Navy Blue Floral Kurti",
+    "category": 1,
+    "image": "items/1_Navy_Blue_Floral_Kur_1gCAdVg.jpg",
+    "color_hex": "#334760",
+    "color_family": "navy",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 3,
+    "date_added": "2026-11-22T13:00:42.264Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 184,
+  "fields": {
+    "user": 1,
+    "name": "black printed kurti",
+    "category": 1,
+    "image": "items/1_black_printed_kurti_B9H7cz7.jpg",
+    "color_hex": "#1f1e1c",
+    "color_family": "black",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 3,
+    "date_added": "2026-11-22T13:00:42.466Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 185,
+  "fields": {
+    "user": 1,
+    "name": "short kurti pink",
+    "category": 1,
+    "image": "items/1_short_kurti_pink_oyKcwP4.jpg",
+    "color_hex": "#9c6782",
+    "color_family": "pink",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 3,
+    "date_added": "2026-11-22T13:00:42.647Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 186,
+  "fields": {
+    "user": 1,
+    "name": "red sweater",
+    "category": 1,
+    "image": "items/1_red_sweater_G2kT0PP.jpg",
+    "color_hex": "#801218",
+    "color_family": "red",
+    "pattern": "plain",
+    "season": "winter",
+    "formality": 2,
+    "date_added": "2026-11-22T13:00:42.889Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 187,
+  "fields": {
+    "user": 1,
+    "name": "black checked skirt",
+    "category": 7,
+    "image": "items/1_black_checked_skirt_zTaLEDY.jpg",
+    "color_hex": "#656057",
+    "color_family": "black",
+    "pattern": "plain",
+    "season": "winter",
+    "formality": 3,
+    "date_added": "2026-11-22T13:00:43.132Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 188,
+  "fields": {
+    "user": 1,
+    "name": "sky blue bow jeans",
+    "category": 6,
+    "image": "items/1_sky_blue_bow_jeans_eb2SKH5.jpg",
+    "color_hex": "#70828f",
+    "color_family": "blue",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 2,
+    "date_added": "2026-11-22T13:00:43.260Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 189,
+  "fields": {
+    "user": 1,
+    "name": "black star pants",
+    "category": 5,
+    "image": "items/1_black_star_pants_5XqU04W.jpg",
+    "color_hex": "#343533",
+    "color_family": "black",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 2,
+    "date_added": "2026-11-22T13:00:43.387Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 190,
+  "fields": {
+    "user": 1,
+    "name": "bow cardigan",
+    "category": 11,
+    "image": "items/1_bow_cardigan_OjDPsxo.jpg",
+    "color_hex": "#ddd7d4",
+    "color_family": "white",
+    "pattern": "plain",
+    "season": "winter",
+    "formality": 2,
+    "date_added": "2026-11-22T13:00:43.551Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 191,
+  "fields": {
+    "user": 1,
+    "name": "butter yellow top",
+    "category": 2,
+    "image": "items/1_butter_yellow_top_a1NdouT.jpg",
+    "color_hex": "#f2e8b0",
+    "color_family": "yellow",
+    "pattern": "plain",
+    "season": "summer",
+    "formality": 2,
+    "date_added": "2026-11-22T13:00:43.690Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 192,
+  "fields": {
+    "user": 1,
+    "name": "beige jacket",
+    "category": 11,
+    "image": "items/1_beige_jacket_ygkOtd9.jpg",
+    "color_hex": "#c7b39d",
+    "color_family": "beige",
+    "pattern": "plain",
+    "season": "winter",
+    "formality": 3,
+    "date_added": "2026-11-22T13:00:43.818Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 193,
+  "fields": {
+    "user": 1,
+    "name": "black skirt",
+    "category": 7,
+    "image": "items/1_black_skirt_tcDSwFN.jpg",
+    "color_hex": "#18191d",
+    "color_family": "black",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 3,
+    "date_added": "2026-11-22T13:00:44.097Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 194,
+  "fields": {
+    "user": 1,
+    "name": "brown jacket",
+    "category": 11,
+    "image": "items/1_brown_jacket_XILhzuR.jpg",
+    "color_hex": "#443d3a",
+    "color_family": "black",
+    "pattern": "plain",
+    "season": "winter",
+    "formality": 2,
+    "date_added": "2026-11-22T13:00:44.570Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 195,
+  "fields": {
+    "user": 1,
+    "name": "Brown Off-Shoulder Top",
+    "category": 1,
+    "image": "items/1_Brown_Off-Shoulder_T_qAHH7YH.jpg",
+    "color_hex": "#39251e",
+    "color_family": "brown",
+    "pattern": "plain",
+    "season": "winter",
+    "formality": 2,
+    "date_added": "2026-11-22T13:00:45.091Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 196,
+  "fields": {
+    "user": 1,
+    "name": "butterfly necklace",
+    "category": 25,
+    "image": "items/1_butterfly_necklace.jpg",
+    "color_hex": "#ad9c90",
+    "color_family": "pink",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 3,
+    "date_added": "2026-11-22T13:06:34.624Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 197,
+  "fields": {
+    "user": 1,
+    "name": "Black Anarkali Frock",
+    "category": 9,
+    "image": "items/1_Black_Anarkali_Frock.jpg",
+    "color_hex": "#121213",
+    "color_family": "black",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 5,
+    "date_added": "2026-12-14T15:03:15.072Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 198,
+  "fields": {
+    "user": 1,
+    "name": "Black Fancy Bag",
+    "category": 16,
+    "image": "items/1_Black_Fancy_Bag.jpg",
+    "color_hex": "#090706",
+    "color_family": "black",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 5,
+    "date_added": "2026-12-14T15:03:15.202Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 199,
+  "fields": {
+    "user": 1,
+    "name": "Black formal bottoms",
+    "category": 8,
+    "image": "items/1_Black_formal_bottoms.jpg",
+    "color_hex": "#181819",
+    "color_family": "black",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 3,
+    "date_added": "2026-12-14T15:03:15.394Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 200,
+  "fields": {
+    "user": 1,
+    "name": "Black Jhumka Earring",
+    "category": 26,
+    "image": "items/1_Black_Jhumka_Earring.jpg",
+    "color_hex": "#ebd7c0",
+    "color_family": "black",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 3,
+    "date_added": "2026-12-14T15:03:15.573Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 201,
+  "fields": {
+    "user": 1,
+    "name": "Black kurti shirt",
+    "category": 1,
+    "image": "items/1_Black_kurti_shirt.jpg",
+    "color_hex": "#030506",
+    "color_family": "black",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 3,
+    "date_added": "2026-12-14T15:03:15.794Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 202,
+  "fields": {
+    "user": 1,
+    "name": "Blue and white kurti shirt",
+    "category": 1,
+    "image": "items/1_Blue_and_white_kurti.jpg",
+    "color_hex": "#5686ab",
+    "color_family": "blue",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 3,
+    "date_added": "2026-12-14T15:03:16.031Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 203,
+  "fields": {
+    "user": 1,
+    "name": "Blue fancy frock",
+    "category": 9,
+    "image": "items/1_Blue_fancy_frock.jpg",
+    "color_hex": "#bba083",
+    "color_family": "navy",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 5,
+    "date_added": "2026-12-14T15:03:16.259Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 204,
+  "fields": {
+    "user": 1,
+    "name": "Blue kurti shirt",
+    "category": 1,
+    "image": "items/1_Blue_kurti_shirt.jpg",
+    "color_hex": "#1b2849",
+    "color_family": "navy",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 3,
+    "date_added": "2026-12-14T15:03:16.527Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 205,
+  "fields": {
+    "user": 1,
+    "name": "Blush pink frock",
+    "category": 9,
+    "image": "items/1_Blush_pink_frock.jpg",
+    "color_hex": "#dabdae",
+    "color_family": "pink",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 5,
+    "date_added": "2026-12-14T15:03:16.763Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 206,
+  "fields": {
+    "user": 1,
+    "name": "Cinderella heels",
+    "category": 13,
+    "image": "items/1_Cinderella_heels.jpg",
+    "color_hex": "#d8b9a3",
+    "color_family": "white",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 4,
+    "date_added": "2026-12-14T15:03:16.925Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 208,
+  "fields": {
+    "user": 1,
+    "name": "Elegant Champagne Pearl Clutch Bag",
+    "category": 16,
+    "image": "items/1_Elegant_Champagne_Pe.jpg",
+    "color_hex": "#d1baa7",
+    "color_family": "white",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 5,
+    "date_added": "2026-12-14T15:03:17.225Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 209,
+  "fields": {
+    "user": 1,
+    "name": "Elegant Ivory Bow Clutch Bag",
+    "category": 16,
+    "image": "items/1_Elegant_Ivory_Bow_Cl.jpg",
+    "color_hex": "#b9aba3",
+    "color_family": "white",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 4,
+    "date_added": "2026-12-14T15:03:17.486Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 210,
+  "fields": {
+    "user": 1,
+    "name": "Golden Desi earrings",
+    "category": 26,
+    "image": "items/1_Golden_Desi_earrings.jpg",
+    "color_hex": "#a7714f",
+    "color_family": "yellow",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 5,
+    "date_added": "2026-12-14T15:03:17.726Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 211,
+  "fields": {
+    "user": 1,
+    "name": "Golden heels fancy",
+    "category": 13,
+    "image": "items/1_Golden_heels_fancy.jpg",
+    "color_hex": "#a58973",
+    "color_family": "yellow",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 5,
+    "date_added": "2026-12-14T15:03:17.920Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 212,
+  "fields": {
+    "user": 1,
+    "name": "High heels platforms bridal",
+    "category": 13,
+    "image": "items/1_High_heels_platforms.jpg",
+    "color_hex": "#c3bab7",
+    "color_family": "white",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 4,
+    "date_added": "2026-12-14T15:03:18.145Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 213,
+  "fields": {
+    "user": 1,
+    "name": "Light Purple lilac kurti shirt",
+    "category": 1,
+    "image": "items/1_Light_Purple_lilac_k.jpg",
+    "color_hex": "#9e9ba9",
+    "color_family": "purple",
+    "pattern": "printed",
+    "season": "all",
+    "formality": 3,
+    "date_added": "2026-12-14T15:03:18.301Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 214,
+  "fields": {
+    "user": 1,
+    "name": "Olive green maxi dress",
+    "category": 9,
+    "image": "items/1_Olive_green_maxi_dre.jpg",
+    "color_hex": "#34321a",
+    "color_family": "green",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 5,
+    "date_added": "2026-12-14T15:03:18.497Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 215,
+  "fields": {
+    "user": 1,
+    "name": "Orange anarkali dress",
+    "category": 9,
+    "image": "items/1_Orange_anarkali_dres.jpg",
+    "color_hex": "#843522",
+    "color_family": "orange",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 5,
+    "date_added": "2026-12-14T15:03:18.731Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 216,
+  "fields": {
+    "user": 1,
+    "name": "Party wear grey earrings",
+    "category": 26,
+    "image": "items/1_Party_wear_grey_earr.jpg",
+    "color_hex": "#47433c",
+    "color_family": "blue",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 5,
+    "date_added": "2026-12-14T15:03:19.001Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 217,
+  "fields": {
+    "user": 1,
+    "name": "pink formal bottoms",
+    "category": 8,
+    "image": "items/1_pink_formal_bottoms.jpg",
+    "color_hex": "#eeced4",
+    "color_family": "pink",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 3,
+    "date_added": "2026-12-14T15:03:19.235Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 218,
+  "fields": {
+    "user": 1,
+    "name": "Pink Kundan Chandbali  jumka  earrings",
+    "category": 26,
+    "image": "items/1_Pink_Kundan_Chandbal.jpg",
+    "color_hex": "#2b2b2b",
+    "color_family": "pink",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 5,
+    "date_added": "2026-12-14T15:03:19.522Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 219,
+  "fields": {
+    "user": 1,
+    "name": "Pink kurti shirt",
+    "category": 1,
+    "image": "items/1_Pink_kurti_shirt.jpg",
+    "color_hex": "#b58971",
+    "color_family": "pink",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 3,
+    "date_added": "2026-12-14T15:03:19.755Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 220,
+  "fields": {
+    "user": 1,
+    "name": "Purple kurti shirt",
+    "category": 1,
+    "image": "items/1_Purple_kurti_shirt.jpg",
+    "color_hex": "#968b9d",
+    "color_family": "purple",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 3,
+    "date_added": "2026-12-14T15:03:19.940Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 221,
+  "fields": {
+    "user": 1,
+    "name": "Red fancy bag",
+    "category": 16,
+    "image": "items/1_Red_fancy_bag.jpg",
+    "color_hex": "#484f4b",
+    "color_family": "red",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 5,
+    "date_added": "2026-12-14T15:03:20.150Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 222,
+  "fields": {
+    "user": 1,
+    "name": "Red kurti shirt",
+    "category": 1,
+    "image": "items/1_Red_kurti_shirt.jpg",
+    "color_hex": "#d2c4b6",
+    "color_family": "red",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 3,
+    "date_added": "2026-12-14T15:03:20.393Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 223,
+  "fields": {
+    "user": 1,
+    "name": "Red Wedding Shoes",
+    "category": 13,
+    "image": "items/1_Red_Wedding_Shoes.jpg",
+    "color_hex": "#a17a57",
+    "color_family": "red",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 5,
+    "date_added": "2026-12-14T15:03:20.647Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 224,
+  "fields": {
+    "user": 1,
+    "name": "Skin and orange kurti shirt",
+    "category": 1,
+    "image": "items/1_Skin_and_orange_kurt.jpg",
+    "color_hex": "#c19d7f",
+    "color_family": "orange",
+    "pattern": "printed",
+    "season": "all",
+    "formality": 2,
+    "date_added": "2026-12-14T15:03:20.882Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 225,
+  "fields": {
+    "user": 1,
+    "name": "White bridal bag",
+    "category": 16,
+    "image": "items/1_White_bridal_bag.jpg",
+    "color_hex": "#bc9580",
+    "color_family": "white",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 5,
+    "date_added": "2026-12-14T15:03:21.013Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 226,
+  "fields": {
+    "user": 1,
+    "name": "White fancy heels",
+    "category": 13,
+    "image": "items/1_White_fancy_heels.jpg",
+    "color_hex": "#978269",
+    "color_family": "white",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 5,
+    "date_added": "2026-12-14T15:03:21.142Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 227,
+  "fields": {
+    "user": 1,
+    "name": "white formal bottoms",
+    "category": 8,
+    "image": "items/1_white_formal_bottoms.jpg",
+    "color_hex": "#e3e0d4",
+    "color_family": "white",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 2,
+    "date_added": "2026-12-14T15:03:21.228Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 228,
+  "fields": {
+    "user": 1,
+    "name": "White golden clutch bag",
+    "category": 16,
+    "image": "items/1_White_golden_clutch_.jpg",
+    "color_hex": "#a89e9a",
+    "color_family": "white",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 5,
+    "date_added": "2026-12-14T15:03:21.491Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 229,
+  "fields": {
+    "user": 1,
+    "name": "White kurti shirt",
+    "category": 1,
+    "image": "items/1_White_kurti_shirt.jpg",
+    "color_hex": "#e6e2ea",
+    "color_family": "white",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 2,
+    "date_added": "2026-12-14T15:03:21.643Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 230,
+  "fields": {
+    "user": 1,
+    "name": "White printed 2 kurti shirt",
+    "category": 1,
+    "image": "items/1_White_printed_2_kurt.jpg",
+    "color_hex": "#a58d74",
+    "color_family": "white",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 2,
+    "date_added": "2026-12-14T15:03:21.843Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 231,
+  "fields": {
+    "user": 1,
+    "name": "White printed kurti shirt",
+    "category": 1,
+    "image": "items/1_White_printed_kurti_.jpg",
+    "color_hex": "#d6d5ce",
+    "color_family": "white",
+    "pattern": "printed",
+    "season": "all",
+    "formality": 1,
+    "date_added": "2026-12-14T15:03:21.979Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 232,
+  "fields": {
+    "user": 1,
+    "name": "Yellow formal bottoms",
+    "category": 8,
+    "image": "items/1_Yellow_formal_bottom.jpg",
+    "color_hex": "#f2e2c0",
+    "color_family": "yellow",
+    "pattern": "plain",
+    "season": "all",
+    "formality": 2,
+    "date_added": "2026-12-14T15:03:22.083Z"
+  }
+},
+{
+  "model": "wardrobe.wardrobeitem",
+  "pk": 233,
+  "fields": {
+    "user": 1,
+    "name": "Yellow kurti shirt",
+    "category": 1,
+    "image": "items/1_Yellow_kurti_shirt.jpg",
+    "color_hex": "#d2c24a",
+    "color_family": "yellow",
+    "pattern": "printed",
+    "season": "all",
+    "formality": 1,
+    "date_added": "2026-12-14T15:03:22.328Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 1,
+  "fields": {
+    "user": 1,
+    "occasion": 1,
+    "request_text": "simple university outfit black and white",
+    "name": "University look",
+    "match_score": 100,
+    "preview": "outfits/outfit_1.jpg",
+    "is_saved": false,
+    "created_at": "2026-11-22T12:38:21.495Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 2,
+  "fields": {
+    "user": 1,
+    "occasion": 1,
+    "request_text": "simple university outfit in black",
+    "name": "University look",
+    "match_score": 100,
+    "preview": "outfits/outfit_2.jpg",
+    "is_saved": false,
+    "created_at": "2026-11-22T12:38:48.102Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 3,
+  "fields": {
+    "user": 1,
+    "occasion": 1,
+    "request_text": "simple university outfit in black",
+    "name": "University look",
+    "match_score": 100,
+    "preview": "outfits/outfit_3.jpg",
+    "is_saved": false,
+    "created_at": "2026-11-22T12:39:07.704Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 4,
+  "fields": {
+    "user": 1,
+    "occasion": 1,
+    "request_text": "simple university outfit in black",
+    "name": "University look",
+    "match_score": 99,
+    "preview": "outfits/outfit_4.jpg",
+    "is_saved": false,
+    "created_at": "2026-11-22T12:39:15.845Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 5,
+  "fields": {
+    "user": 1,
+    "occasion": 1,
+    "request_text": "simple university outfit in white do not use any other color only use white",
+    "name": "University look",
+    "match_score": 100,
+    "preview": "outfits/outfit_5.jpg",
+    "is_saved": false,
+    "created_at": "2026-11-22T12:39:56.509Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 6,
+  "fields": {
+    "user": 1,
+    "occasion": 1,
+    "request_text": "simple university outfit in white",
+    "name": "University look",
+    "match_score": 100,
+    "preview": "outfits/outfit_6.jpg",
+    "is_saved": false,
+    "created_at": "2026-11-22T12:40:10.652Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 7,
+  "fields": {
+    "user": 1,
+    "occasion": 6,
+    "request_text": "semi formal outfit using bright colours",
+    "name": "Formal look",
+    "match_score": 76,
+    "preview": "outfits/outfit_7.jpg",
+    "is_saved": false,
+    "created_at": "2026-11-22T12:40:41.221Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 8,
+  "fields": {
+    "user": 1,
+    "occasion": 6,
+    "request_text": "semi formal outfit using bright colours",
+    "name": "Formal look",
+    "match_score": 77,
+    "preview": "outfits/outfit_8.jpg",
+    "is_saved": false,
+    "created_at": "2026-11-22T12:41:00.024Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 9,
+  "fields": {
+    "user": 1,
+    "occasion": 6,
+    "request_text": "semi formal outfit using bright colours",
+    "name": "Formal look",
+    "match_score": 78,
+    "preview": "outfits/outfit_9.jpg",
+    "is_saved": true,
+    "created_at": "2026-11-22T12:41:10.505Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 10,
+  "fields": {
+    "user": 1,
+    "occasion": 1,
+    "request_text": "all black outfit",
+    "name": "University look",
+    "match_score": 100,
+    "preview": "outfits/outfit_10.jpg",
+    "is_saved": false,
+    "created_at": "2026-11-22T12:53:38.028Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 11,
+  "fields": {
+    "user": 1,
+    "occasion": 1,
+    "request_text": "all white",
+    "name": "University look",
+    "match_score": 100,
+    "preview": "outfits/outfit_11.jpg",
+    "is_saved": false,
+    "created_at": "2026-11-22T13:03:31.333Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 12,
+  "fields": {
+    "user": 1,
+    "occasion": 1,
+    "request_text": "all white",
+    "name": "University look",
+    "match_score": 100,
+    "preview": "outfits/outfit_12.jpg",
+    "is_saved": false,
+    "created_at": "2026-11-22T13:03:45.399Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 13,
+  "fields": {
+    "user": 1,
+    "occasion": 1,
+    "request_text": "all white outfit",
+    "name": "University look",
+    "match_score": 100,
+    "preview": "outfits/outfit_13.jpg",
+    "is_saved": false,
+    "created_at": "2026-11-22T13:03:59.237Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 14,
+  "fields": {
+    "user": 1,
+    "occasion": 1,
+    "request_text": "yellow outfit",
+    "name": "University look",
+    "match_score": 79,
+    "preview": "outfits/outfit_14.jpg",
+    "is_saved": false,
+    "created_at": "2026-11-22T13:04:51.989Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 15,
+  "fields": {
+    "user": 1,
+    "occasion": 1,
+    "request_text": "formal fit",
+    "name": "University look",
+    "match_score": 77,
+    "preview": "outfits/outfit_15.jpg",
+    "is_saved": false,
+    "created_at": "2026-11-22T13:05:09.371Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 16,
+  "fields": {
+    "user": 1,
+    "occasion": 1,
+    "request_text": "",
+    "name": "University look",
+    "match_score": 79,
+    "preview": "outfits/outfit_16.jpg",
+    "is_saved": false,
+    "created_at": "2026-11-22T13:07:20.856Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 17,
+  "fields": {
+    "user": 1,
+    "occasion": 1,
+    "request_text": "",
+    "name": "University look",
+    "match_score": 78,
+    "preview": "outfits/outfit_17.jpg",
+    "is_saved": false,
+    "created_at": "2026-11-22T13:07:32.741Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 18,
+  "fields": {
+    "user": 1,
+    "occasion": 1,
+    "request_text": "",
+    "name": "University look",
+    "match_score": 78,
+    "preview": "outfits/outfit_18.jpg",
+    "is_saved": false,
+    "created_at": "2026-11-22T13:07:36.641Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 19,
+  "fields": {
+    "user": 1,
+    "occasion": 1,
+    "request_text": "",
+    "name": "University look",
+    "match_score": 78,
+    "preview": "outfits/outfit_19.jpg",
+    "is_saved": false,
+    "created_at": "2026-11-22T13:07:39.742Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 20,
+  "fields": {
+    "user": 1,
+    "occasion": 1,
+    "request_text": "",
+    "name": "University look",
+    "match_score": 76,
+    "preview": "outfits/outfit_20.jpg",
+    "is_saved": false,
+    "created_at": "2026-11-22T13:09:15.012Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 21,
+  "fields": {
+    "user": 1,
+    "occasion": 1,
+    "request_text": "",
+    "name": "University look",
+    "match_score": 76,
+    "preview": "outfits/outfit_21.jpg",
+    "is_saved": true,
+    "created_at": "2026-11-22T13:09:22.386Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 22,
+  "fields": {
+    "user": 1,
+    "occasion": 2,
+    "request_text": "",
+    "name": "Casual look",
+    "match_score": 72,
+    "preview": "outfits/outfit_22.jpg",
+    "is_saved": false,
+    "created_at": "2026-11-24T06:20:02.564Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 23,
+  "fields": {
+    "user": 1,
+    "occasion": 1,
+    "request_text": "simple university outfit black and white",
+    "name": "University look",
+    "match_score": 100,
+    "preview": "outfits/outfit_23.jpg",
+    "is_saved": false,
+    "created_at": "2026-11-24T06:22:50.926Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 24,
+  "fields": {
+    "user": 1,
+    "occasion": 4,
+    "request_text": "red outfit",
+    "name": "Wedding look",
+    "match_score": 65,
+    "preview": "outfits/outfit_24.jpg",
+    "is_saved": false,
+    "created_at": "2026-11-24T06:23:29.007Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 25,
+  "fields": {
+    "user": 1,
+    "occasion": 6,
+    "request_text": "",
+    "name": "Formal look",
+    "match_score": 68,
+    "preview": "outfits/outfit_25.jpg",
+    "is_saved": true,
+    "created_at": "2026-12-07T16:48:09.143Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 26,
+  "fields": {
+    "user": 1,
+    "occasion": 4,
+    "request_text": "",
+    "name": "Wedding look",
+    "match_score": 70,
+    "preview": "outfits/outfit_26.jpg",
+    "is_saved": false,
+    "created_at": "2026-12-14T15:11:32.072Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 27,
+  "fields": {
+    "user": 1,
+    "occasion": 4,
+    "request_text": "",
+    "name": "Wedding look",
+    "match_score": 70,
+    "preview": "outfits/outfit_27.jpg",
+    "is_saved": false,
+    "created_at": "2026-12-14T15:11:40.962Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 28,
+  "fields": {
+    "user": 1,
+    "occasion": 4,
+    "request_text": "",
+    "name": "Wedding look",
+    "match_score": 70,
+    "preview": "outfits/outfit_28.jpg",
+    "is_saved": false,
+    "created_at": "2026-12-14T15:11:44.814Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 29,
+  "fields": {
+    "user": 1,
+    "occasion": 4,
+    "request_text": "",
+    "name": "Wedding look",
+    "match_score": 70,
+    "preview": "outfits/outfit_29.jpg",
+    "is_saved": false,
+    "created_at": "2026-12-14T15:11:58.676Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 30,
+  "fields": {
+    "user": 1,
+    "occasion": 1,
+    "request_text": "simple university outfit black and white",
+    "name": "University look",
+    "match_score": 100,
+    "preview": "outfits/outfit_30.jpg",
+    "is_saved": false,
+    "created_at": "2026-12-14T15:12:35.663Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 31,
+  "fields": {
+    "user": 1,
+    "occasion": 2,
+    "request_text": "red outfit",
+    "name": "Casual look",
+    "match_score": 73,
+    "preview": "outfits/outfit_31.jpg",
+    "is_saved": false,
+    "created_at": "2026-12-14T15:13:01.332Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 32,
+  "fields": {
+    "user": 1,
+    "occasion": 2,
+    "request_text": "burgendy color",
+    "name": "Casual look",
+    "match_score": 72,
+    "preview": "outfits/outfit_32.jpg",
+    "is_saved": false,
+    "created_at": "2026-12-14T15:13:15.150Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 33,
+  "fields": {
+    "user": 1,
+    "occasion": 1,
+    "request_text": "",
+    "name": "University look",
+    "match_score": 76,
+    "preview": "outfits/outfit_33.jpg",
+    "is_saved": false,
+    "created_at": "2026-12-14T15:13:38.955Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 34,
+  "fields": {
+    "user": 1,
+    "occasion": 1,
+    "request_text": "all black outfit",
+    "name": "University look",
+    "match_score": 100,
+    "preview": "outfits/outfit_34.jpg",
+    "is_saved": false,
+    "created_at": "2026-12-14T15:13:51.424Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 35,
+  "fields": {
+    "user": 1,
+    "occasion": 1,
+    "request_text": "all black outfit",
+    "name": "University look",
+    "match_score": 100,
+    "preview": "outfits/outfit_35.jpg",
+    "is_saved": false,
+    "created_at": "2026-12-14T15:14:01.606Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 36,
+  "fields": {
+    "user": 1,
+    "occasion": 1,
+    "request_text": "all black outfit",
+    "name": "University look",
+    "match_score": 100,
+    "preview": "outfits/outfit_36.jpg",
+    "is_saved": true,
+    "created_at": "2026-12-14T15:14:07.748Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 37,
+  "fields": {
+    "user": 1,
+    "occasion": 4,
+    "request_text": "",
+    "name": "Wedding look",
+    "match_score": 76,
+    "preview": "outfits/outfit_37.jpg",
+    "is_saved": false,
+    "created_at": "2026-12-14T16:30:58.005Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 38,
+  "fields": {
+    "user": 1,
+    "occasion": 4,
+    "request_text": "",
+    "name": "Wedding look",
+    "match_score": 77,
+    "preview": "outfits/outfit_38.jpg",
+    "is_saved": false,
+    "created_at": "2026-12-14T16:31:15.262Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 39,
+  "fields": {
+    "user": 1,
+    "occasion": 4,
+    "request_text": "",
+    "name": "Wedding look",
+    "match_score": 75,
+    "preview": "outfits/outfit_39.jpg",
+    "is_saved": false,
+    "created_at": "2026-12-14T16:31:23.849Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 40,
+  "fields": {
+    "user": 1,
+    "occasion": 4,
+    "request_text": "",
+    "name": "Wedding look",
+    "match_score": 76,
+    "preview": "outfits/outfit_40.jpg",
+    "is_saved": false,
+    "created_at": "2026-12-14T16:31:27.931Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 41,
+  "fields": {
+    "user": 1,
+    "occasion": 1,
+    "request_text": "",
+    "name": "University look",
+    "match_score": 79,
+    "preview": "outfits/outfit_41.jpg",
+    "is_saved": false,
+    "created_at": "2026-12-14T16:31:36.467Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 42,
+  "fields": {
+    "user": 1,
+    "occasion": 1,
+    "request_text": "",
+    "name": "University look",
+    "match_score": 84,
+    "preview": "outfits/outfit_42.jpg",
+    "is_saved": false,
+    "created_at": "2026-12-14T16:31:48.961Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 43,
+  "fields": {
+    "user": 1,
+    "occasion": 1,
+    "request_text": "",
+    "name": "University look",
+    "match_score": 81,
+    "preview": "outfits/outfit_43.jpg",
+    "is_saved": false,
+    "created_at": "2026-12-14T16:31:54.148Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 44,
+  "fields": {
+    "user": 1,
+    "occasion": 1,
+    "request_text": "",
+    "name": "University look",
+    "match_score": 80,
+    "preview": "outfits/outfit_44.jpg",
+    "is_saved": false,
+    "created_at": "2026-12-14T16:31:59.660Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 45,
+  "fields": {
+    "user": 1,
+    "occasion": 1,
+    "request_text": "",
+    "name": "University look",
+    "match_score": 81,
+    "preview": "outfits/outfit_45.jpg",
+    "is_saved": false,
+    "created_at": "2026-12-14T16:32:02.848Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 46,
+  "fields": {
+    "user": 1,
+    "occasion": 1,
+    "request_text": "",
+    "name": "University look",
+    "match_score": 78,
+    "preview": "outfits/outfit_46.jpg",
+    "is_saved": false,
+    "created_at": "2026-12-14T16:32:07.013Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 47,
+  "fields": {
+    "user": 1,
+    "occasion": 4,
+    "request_text": "",
+    "name": "Wedding look",
+    "match_score": 76,
+    "preview": "outfits/outfit_47.jpg",
+    "is_saved": false,
+    "created_at": "2026-12-14T16:32:28.709Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 48,
+  "fields": {
+    "user": 1,
+    "occasion": 4,
+    "request_text": "pink",
+    "name": "Wedding look",
+    "match_score": 98,
+    "preview": "outfits/outfit_48.jpg",
+    "is_saved": false,
+    "created_at": "2026-12-14T16:32:50.264Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 49,
+  "fields": {
+    "user": 1,
+    "occasion": 4,
+    "request_text": "pink",
+    "name": "Wedding look",
+    "match_score": 97,
+    "preview": "outfits/outfit_49.jpg",
+    "is_saved": false,
+    "created_at": "2026-12-14T16:33:14.052Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 50,
+  "fields": {
+    "user": 1,
+    "occasion": 4,
+    "request_text": "pink",
+    "name": "Wedding look",
+    "match_score": 95,
+    "preview": "outfits/outfit_50.jpg",
+    "is_saved": false,
+    "created_at": "2026-12-14T16:33:21.129Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 51,
+  "fields": {
+    "user": 1,
+    "occasion": 1,
+    "request_text": "black",
+    "name": "University look",
+    "match_score": 100,
+    "preview": "outfits/outfit_51.jpg",
+    "is_saved": false,
+    "created_at": "2026-12-14T16:33:32.561Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 52,
+  "fields": {
+    "user": 1,
+    "occasion": 1,
+    "request_text": "all black",
+    "name": "University look",
+    "match_score": 100,
+    "preview": "outfits/outfit_52.jpg",
+    "is_saved": false,
+    "created_at": "2026-12-14T16:33:46.766Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 53,
+  "fields": {
+    "user": 1,
+    "occasion": 2,
+    "request_text": "",
+    "name": "Casual look",
+    "match_score": 70,
+    "preview": "outfits/outfit_53.jpg",
+    "is_saved": false,
+    "created_at": "2026-12-14T16:34:22.503Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 54,
+  "fields": {
+    "user": 1,
+    "occasion": 2,
+    "request_text": "",
+    "name": "Casual look",
+    "match_score": 70,
+    "preview": "outfits/outfit_54.jpg",
+    "is_saved": false,
+    "created_at": "2026-12-14T16:34:27.405Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 55,
+  "fields": {
+    "user": 1,
+    "occasion": 2,
+    "request_text": "",
+    "name": "Casual look",
+    "match_score": 69,
+    "preview": "outfits/outfit_55.jpg",
+    "is_saved": false,
+    "created_at": "2026-12-14T16:34:30.485Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 56,
+  "fields": {
+    "user": 1,
+    "occasion": 5,
+    "request_text": "",
+    "name": "Interview look",
+    "match_score": 82,
+    "preview": "outfits/outfit_56.jpg",
+    "is_saved": false,
+    "created_at": "2026-12-14T16:34:44.612Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 57,
+  "fields": {
+    "user": 1,
+    "occasion": 5,
+    "request_text": "",
+    "name": "Interview look",
+    "match_score": 81,
+    "preview": "outfits/outfit_57.jpg",
+    "is_saved": false,
+    "created_at": "2026-12-14T16:34:48.356Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 58,
+  "fields": {
+    "user": 1,
+    "occasion": 5,
+    "request_text": "",
+    "name": "Interview look",
+    "match_score": 80,
+    "preview": "outfits/outfit_58.jpg",
+    "is_saved": false,
+    "created_at": "2026-12-14T16:34:57.024Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 59,
+  "fields": {
+    "user": 1,
+    "occasion": 5,
+    "request_text": "",
+    "name": "Interview look",
+    "match_score": 82,
+    "preview": "outfits/outfit_59.jpg",
+    "is_saved": false,
+    "created_at": "2026-12-14T16:35:05.533Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 60,
+  "fields": {
+    "user": 1,
+    "occasion": 5,
+    "request_text": "",
+    "name": "Interview look",
+    "match_score": 77,
+    "preview": "outfits/outfit_60.jpg",
+    "is_saved": false,
+    "created_at": "2026-12-14T16:35:09.913Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 61,
+  "fields": {
+    "user": 1,
+    "occasion": 5,
+    "request_text": "decent formal look",
+    "name": "Interview look",
+    "match_score": 80,
+    "preview": "outfits/outfit_61.jpg",
+    "is_saved": false,
+    "created_at": "2026-12-14T16:35:30.821Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 62,
+  "fields": {
+    "user": 1,
+    "occasion": 5,
+    "request_text": "decent formal look",
+    "name": "Interview look",
+    "match_score": 80,
+    "preview": "outfits/outfit_62.jpg",
+    "is_saved": false,
+    "created_at": "2026-12-14T16:35:50.328Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 63,
+  "fields": {
+    "user": 1,
+    "occasion": 5,
+    "request_text": "decent formal look",
+    "name": "Interview look",
+    "match_score": 82,
+    "preview": "outfits/outfit_63.jpg",
+    "is_saved": false,
+    "created_at": "2026-12-14T16:35:55.049Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 64,
+  "fields": {
+    "user": 1,
+    "occasion": 5,
+    "request_text": "decent formal look",
+    "name": "Interview look",
+    "match_score": 85,
+    "preview": "outfits/outfit_64.jpg",
+    "is_saved": false,
+    "created_at": "2026-12-14T16:35:58.313Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 65,
+  "fields": {
+    "user": 1,
+    "occasion": 5,
+    "request_text": "decent formal look",
+    "name": "Interview look",
+    "match_score": 79,
+    "preview": "outfits/outfit_65.jpg",
+    "is_saved": false,
+    "created_at": "2026-12-14T16:36:01.090Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 66,
+  "fields": {
+    "user": 1,
+    "occasion": 5,
+    "request_text": "decent formal look",
+    "name": "Interview look",
+    "match_score": 83,
+    "preview": "outfits/outfit_66.jpg",
+    "is_saved": false,
+    "created_at": "2026-12-14T16:36:04.840Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 67,
+  "fields": {
+    "user": 1,
+    "occasion": 5,
+    "request_text": "decent formal look",
+    "name": "Interview look",
+    "match_score": 83,
+    "preview": "outfits/outfit_67.jpg",
+    "is_saved": false,
+    "created_at": "2026-12-14T16:36:08.113Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 68,
+  "fields": {
+    "user": 1,
+    "occasion": 3,
+    "request_text": "",
+    "name": "Party look",
+    "match_score": 84,
+    "preview": "outfits/outfit_68.jpg",
+    "is_saved": false,
+    "created_at": "2026-12-14T16:36:23.989Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 69,
+  "fields": {
+    "user": 1,
+    "occasion": 3,
+    "request_text": "",
+    "name": "Party look",
+    "match_score": 80,
+    "preview": "outfits/outfit_69.jpg",
+    "is_saved": false,
+    "created_at": "2026-12-14T16:36:27.439Z"
+  }
+},
+{
+  "model": "wardrobe.outfit",
+  "pk": 70,
+  "fields": {
+    "user": 1,
+    "occasion": 3,
+    "request_text": "",
+    "name": "Party look",
+    "match_score": 81,
+    "preview": "outfits/outfit_70.jpg",
+    "is_saved": false,
+    "created_at": "2026-12-14T16:36:47.517Z"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 62,
+  "fields": {
+    "outfit": 11,
+    "item": 134,
+    "slot_type": "shoes"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 64,
+  "fields": {
+    "outfit": 11,
+    "item": 163,
+    "slot_type": "hijab"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 66,
+  "fields": {
+    "outfit": 12,
+    "item": 179,
+    "slot_type": "bottom"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 70,
+  "fields": {
+    "outfit": 12,
+    "item": 144,
+    "slot_type": "outer"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 71,
+  "fields": {
+    "outfit": 13,
+    "item": 191,
+    "slot_type": "top"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 73,
+  "fields": {
+    "outfit": 13,
+    "item": 82,
+    "slot_type": "shoes"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 75,
+  "fields": {
+    "outfit": 13,
+    "item": 163,
+    "slot_type": "hijab"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 76,
+  "fields": {
+    "outfit": 13,
+    "item": 144,
+    "slot_type": "outer"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 79,
+  "fields": {
+    "outfit": 14,
+    "item": 136,
+    "slot_type": "shoes"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 80,
+  "fields": {
+    "outfit": 14,
+    "item": 114,
+    "slot_type": "bag"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 81,
+  "fields": {
+    "outfit": 14,
+    "item": 163,
+    "slot_type": "hijab"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 82,
+  "fields": {
+    "outfit": 15,
+    "item": 191,
+    "slot_type": "top"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 84,
+  "fields": {
+    "outfit": 15,
+    "item": 136,
+    "slot_type": "shoes"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 87,
+  "fields": {
+    "outfit": 15,
+    "item": 135,
+    "slot_type": "hijab"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 88,
+  "fields": {
+    "outfit": 16,
+    "item": 195,
+    "slot_type": "top"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 89,
+  "fields": {
+    "outfit": 16,
+    "item": 193,
+    "slot_type": "bottom"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 92,
+  "fields": {
+    "outfit": 16,
+    "item": 163,
+    "slot_type": "hijab"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 93,
+  "fields": {
+    "outfit": 17,
+    "item": 191,
+    "slot_type": "top"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 94,
+  "fields": {
+    "outfit": 17,
+    "item": 193,
+    "slot_type": "bottom"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 95,
+  "fields": {
+    "outfit": 17,
+    "item": 136,
+    "slot_type": "shoes"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 97,
+  "fields": {
+    "outfit": 17,
+    "item": 168,
+    "slot_type": "hijab"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 98,
+  "fields": {
+    "outfit": 18,
+    "item": 191,
+    "slot_type": "top"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 100,
+  "fields": {
+    "outfit": 18,
+    "item": 136,
+    "slot_type": "shoes"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 102,
+  "fields": {
+    "outfit": 18,
+    "item": 163,
+    "slot_type": "hijab"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 103,
+  "fields": {
+    "outfit": 19,
+    "item": 191,
+    "slot_type": "top"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 104,
+  "fields": {
+    "outfit": 19,
+    "item": 187,
+    "slot_type": "bottom"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 105,
+  "fields": {
+    "outfit": 19,
+    "item": 136,
+    "slot_type": "shoes"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 110,
+  "fields": {
+    "outfit": 20,
+    "item": 134,
+    "slot_type": "shoes"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 112,
+  "fields": {
+    "outfit": 20,
+    "item": 81,
+    "slot_type": "accessory"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 113,
+  "fields": {
+    "outfit": 20,
+    "item": 135,
+    "slot_type": "hijab"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 114,
+  "fields": {
+    "outfit": 20,
+    "item": 149,
+    "slot_type": "outer"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 115,
+  "fields": {
+    "outfit": 21,
+    "item": 162,
+    "slot_type": "dress"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 116,
+  "fields": {
+    "outfit": 21,
+    "item": 136,
+    "slot_type": "shoes"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 118,
+  "fields": {
+    "outfit": 21,
+    "item": 163,
+    "slot_type": "hijab"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 119,
+  "fields": {
+    "outfit": 21,
+    "item": 192,
+    "slot_type": "outer"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 122,
+  "fields": {
+    "outfit": 22,
+    "item": 134,
+    "slot_type": "shoes"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 123,
+  "fields": {
+    "outfit": 22,
+    "item": 121,
+    "slot_type": "bag"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 125,
+  "fields": {
+    "outfit": 22,
+    "item": 166,
+    "slot_type": "hijab"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 126,
+  "fields": {
+    "outfit": 23,
+    "item": 191,
+    "slot_type": "top"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 127,
+  "fields": {
+    "outfit": 23,
+    "item": 179,
+    "slot_type": "bottom"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 129,
+  "fields": {
+    "outfit": 23,
+    "item": 119,
+    "slot_type": "bag"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 130,
+  "fields": {
+    "outfit": 23,
+    "item": 135,
+    "slot_type": "hijab"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 131,
+  "fields": {
+    "outfit": 24,
+    "item": 156,
+    "slot_type": "dress"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 132,
+  "fields": {
+    "outfit": 24,
+    "item": 140,
+    "slot_type": "shoes"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 133,
+  "fields": {
+    "outfit": 24,
+    "item": 119,
+    "slot_type": "bag"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 134,
+  "fields": {
+    "outfit": 24,
+    "item": 78,
+    "slot_type": "accessory"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 135,
+  "fields": {
+    "outfit": 24,
+    "item": 166,
+    "slot_type": "hijab"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 138,
+  "fields": {
+    "outfit": 25,
+    "item": 140,
+    "slot_type": "shoes"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 139,
+  "fields": {
+    "outfit": 25,
+    "item": 112,
+    "slot_type": "bag"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 140,
+  "fields": {
+    "outfit": 25,
+    "item": 163,
+    "slot_type": "hijab"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 141,
+  "fields": {
+    "outfit": 25,
+    "item": 142,
+    "slot_type": "outer"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 142,
+  "fields": {
+    "outfit": 26,
+    "item": 205,
+    "slot_type": "dress"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 143,
+  "fields": {
+    "outfit": 26,
+    "item": 226,
+    "slot_type": "shoes"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 146,
+  "fields": {
+    "outfit": 26,
+    "item": 142,
+    "slot_type": "outer"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 148,
+  "fields": {
+    "outfit": 27,
+    "item": 226,
+    "slot_type": "shoes"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 151,
+  "fields": {
+    "outfit": 27,
+    "item": 142,
+    "slot_type": "outer"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 152,
+  "fields": {
+    "outfit": 28,
+    "item": 205,
+    "slot_type": "dress"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 153,
+  "fields": {
+    "outfit": 28,
+    "item": 226,
+    "slot_type": "shoes"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 154,
+  "fields": {
+    "outfit": 28,
+    "item": 225,
+    "slot_type": "bag"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 156,
+  "fields": {
+    "outfit": 28,
+    "item": 148,
+    "slot_type": "outer"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 157,
+  "fields": {
+    "outfit": 29,
+    "item": 215,
+    "slot_type": "dress"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 158,
+  "fields": {
+    "outfit": 29,
+    "item": 223,
+    "slot_type": "shoes"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 160,
+  "fields": {
+    "outfit": 29,
+    "item": 76,
+    "slot_type": "accessory"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 161,
+  "fields": {
+    "outfit": 29,
+    "item": 163,
+    "slot_type": "hijab"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 163,
+  "fields": {
+    "outfit": 30,
+    "item": 191,
+    "slot_type": "top"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 168,
+  "fields": {
+    "outfit": 30,
+    "item": 190,
+    "slot_type": "outer"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 169,
+  "fields": {
+    "outfit": 31,
+    "item": 154,
+    "slot_type": "dress"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 170,
+  "fields": {
+    "outfit": 31,
+    "item": 136,
+    "slot_type": "shoes"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 171,
+  "fields": {
+    "outfit": 31,
+    "item": 221,
+    "slot_type": "bag"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 172,
+  "fields": {
+    "outfit": 31,
+    "item": 73,
+    "slot_type": "accessory"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 173,
+  "fields": {
+    "outfit": 31,
+    "item": 166,
+    "slot_type": "hijab"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 174,
+  "fields": {
+    "outfit": 32,
+    "item": 202,
+    "slot_type": "top"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 176,
+  "fields": {
+    "outfit": 32,
+    "item": 134,
+    "slot_type": "shoes"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 180,
+  "fields": {
+    "outfit": 32,
+    "item": 152,
+    "slot_type": "outer"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 181,
+  "fields": {
+    "outfit": 33,
+    "item": 224,
+    "slot_type": "top"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 182,
+  "fields": {
+    "outfit": 33,
+    "item": 193,
+    "slot_type": "bottom"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 184,
+  "fields": {
+    "outfit": 33,
+    "item": 225,
+    "slot_type": "bag"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 186,
+  "fields": {
+    "outfit": 34,
+    "item": 201,
+    "slot_type": "top"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 189,
+  "fields": {
+    "outfit": 34,
+    "item": 198,
+    "slot_type": "bag"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 190,
+  "fields": {
+    "outfit": 34,
+    "item": 216,
+    "slot_type": "accessory"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 191,
+  "fields": {
+    "outfit": 34,
+    "item": 135,
+    "slot_type": "hijab"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 192,
+  "fields": {
+    "outfit": 34,
+    "item": 142,
+    "slot_type": "outer"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 193,
+  "fields": {
+    "outfit": 35,
+    "item": 201,
+    "slot_type": "top"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 194,
+  "fields": {
+    "outfit": 35,
+    "item": 189,
+    "slot_type": "bottom"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 195,
+  "fields": {
+    "outfit": 35,
+    "item": 140,
+    "slot_type": "shoes"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 196,
+  "fields": {
+    "outfit": 35,
+    "item": 198,
+    "slot_type": "bag"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 197,
+  "fields": {
+    "outfit": 35,
+    "item": 135,
+    "slot_type": "hijab"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 198,
+  "fields": {
+    "outfit": 36,
+    "item": 201,
+    "slot_type": "top"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 199,
+  "fields": {
+    "outfit": 36,
+    "item": 199,
+    "slot_type": "bottom"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 202,
+  "fields": {
+    "outfit": 36,
+    "item": 135,
+    "slot_type": "hijab"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 203,
+  "fields": {
+    "outfit": 37,
+    "item": 203,
+    "slot_type": "dress"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 204,
+  "fields": {
+    "outfit": 37,
+    "item": 140,
+    "slot_type": "shoes"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 205,
+  "fields": {
+    "outfit": 37,
+    "item": 225,
+    "slot_type": "bag"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 206,
+  "fields": {
+    "outfit": 37,
+    "item": 218,
+    "slot_type": "accessory"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 207,
+  "fields": {
+    "outfit": 37,
+    "item": 166,
+    "slot_type": "hijab"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 208,
+  "fields": {
+    "outfit": 37,
+    "item": 148,
+    "slot_type": "outer"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 209,
+  "fields": {
+    "outfit": 38,
+    "item": 197,
+    "slot_type": "dress"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 210,
+  "fields": {
+    "outfit": 38,
+    "item": 206,
+    "slot_type": "shoes"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 211,
+  "fields": {
+    "outfit": 38,
+    "item": 228,
+    "slot_type": "bag"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 212,
+  "fields": {
+    "outfit": 38,
+    "item": 166,
+    "slot_type": "hijab"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 213,
+  "fields": {
+    "outfit": 38,
+    "item": 142,
+    "slot_type": "outer"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 214,
+  "fields": {
+    "outfit": 39,
+    "item": 203,
+    "slot_type": "dress"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 215,
+  "fields": {
+    "outfit": 39,
+    "item": 212,
+    "slot_type": "shoes"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 216,
+  "fields": {
+    "outfit": 39,
+    "item": 208,
+    "slot_type": "bag"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 217,
+  "fields": {
+    "outfit": 39,
+    "item": 168,
+    "slot_type": "hijab"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 218,
+  "fields": {
+    "outfit": 39,
+    "item": 148,
+    "slot_type": "outer"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 219,
+  "fields": {
+    "outfit": 40,
+    "item": 197,
+    "slot_type": "dress"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 220,
+  "fields": {
+    "outfit": 40,
+    "item": 206,
+    "slot_type": "shoes"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 221,
+  "fields": {
+    "outfit": 40,
+    "item": 225,
+    "slot_type": "bag"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 222,
+  "fields": {
+    "outfit": 40,
+    "item": 135,
+    "slot_type": "hijab"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 223,
+  "fields": {
+    "outfit": 40,
+    "item": 145,
+    "slot_type": "outer"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 224,
+  "fields": {
+    "outfit": 41,
+    "item": 181,
+    "slot_type": "top"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 225,
+  "fields": {
+    "outfit": 41,
+    "item": 227,
+    "slot_type": "bottom"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 226,
+  "fields": {
+    "outfit": 41,
+    "item": 132,
+    "slot_type": "shoes"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 228,
+  "fields": {
+    "outfit": 41,
+    "item": 200,
+    "slot_type": "accessory"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 229,
+  "fields": {
+    "outfit": 41,
+    "item": 135,
+    "slot_type": "hijab"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 230,
+  "fields": {
+    "outfit": 42,
+    "item": 229,
+    "slot_type": "top"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 231,
+  "fields": {
+    "outfit": 42,
+    "item": 187,
+    "slot_type": "bottom"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 232,
+  "fields": {
+    "outfit": 42,
+    "item": 132,
+    "slot_type": "shoes"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 234,
+  "fields": {
+    "outfit": 42,
+    "item": 175,
+    "slot_type": "hijab"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 235,
+  "fields": {
+    "outfit": 43,
+    "item": 230,
+    "slot_type": "top"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 236,
+  "fields": {
+    "outfit": 43,
+    "item": 232,
+    "slot_type": "bottom"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 237,
+  "fields": {
+    "outfit": 43,
+    "item": 136,
+    "slot_type": "shoes"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 238,
+  "fields": {
+    "outfit": 43,
+    "item": 119,
+    "slot_type": "bag"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 239,
+  "fields": {
+    "outfit": 43,
+    "item": 77,
+    "slot_type": "accessory"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 240,
+  "fields": {
+    "outfit": 43,
+    "item": 177,
+    "slot_type": "hijab"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 241,
+  "fields": {
+    "outfit": 44,
+    "item": 183,
+    "slot_type": "top"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 242,
+  "fields": {
+    "outfit": 44,
+    "item": 188,
+    "slot_type": "bottom"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 243,
+  "fields": {
+    "outfit": 44,
+    "item": 132,
+    "slot_type": "shoes"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 244,
+  "fields": {
+    "outfit": 44,
+    "item": 112,
+    "slot_type": "bag"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 245,
+  "fields": {
+    "outfit": 44,
+    "item": 135,
+    "slot_type": "hijab"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 246,
+  "fields": {
+    "outfit": 44,
+    "item": 190,
+    "slot_type": "outer"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 247,
+  "fields": {
+    "outfit": 45,
+    "item": 184,
+    "slot_type": "top"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 248,
+  "fields": {
+    "outfit": 45,
+    "item": 232,
+    "slot_type": "bottom"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 249,
+  "fields": {
+    "outfit": 45,
+    "item": 132,
+    "slot_type": "shoes"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 251,
+  "fields": {
+    "outfit": 45,
+    "item": 77,
+    "slot_type": "accessory"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 252,
+  "fields": {
+    "outfit": 45,
+    "item": 177,
+    "slot_type": "hijab"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 253,
+  "fields": {
+    "outfit": 45,
+    "item": 194,
+    "slot_type": "outer"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 254,
+  "fields": {
+    "outfit": 46,
+    "item": 230,
+    "slot_type": "top"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 255,
+  "fields": {
+    "outfit": 46,
+    "item": 180,
+    "slot_type": "bottom"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 256,
+  "fields": {
+    "outfit": 46,
+    "item": 123,
+    "slot_type": "shoes"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 258,
+  "fields": {
+    "outfit": 46,
+    "item": 73,
+    "slot_type": "accessory"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 259,
+  "fields": {
+    "outfit": 46,
+    "item": 173,
+    "slot_type": "hijab"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 260,
+  "fields": {
+    "outfit": 47,
+    "item": 205,
+    "slot_type": "dress"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 261,
+  "fields": {
+    "outfit": 47,
+    "item": 206,
+    "slot_type": "shoes"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 262,
+  "fields": {
+    "outfit": 47,
+    "item": 208,
+    "slot_type": "bag"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 263,
+  "fields": {
+    "outfit": 47,
+    "item": 166,
+    "slot_type": "hijab"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 264,
+  "fields": {
+    "outfit": 47,
+    "item": 142,
+    "slot_type": "outer"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 265,
+  "fields": {
+    "outfit": 48,
+    "item": 205,
+    "slot_type": "dress"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 266,
+  "fields": {
+    "outfit": 48,
+    "item": 140,
+    "slot_type": "shoes"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 267,
+  "fields": {
+    "outfit": 48,
+    "item": 119,
+    "slot_type": "bag"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 268,
+  "fields": {
+    "outfit": 48,
+    "item": 218,
+    "slot_type": "accessory"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 269,
+  "fields": {
+    "outfit": 48,
+    "item": 163,
+    "slot_type": "hijab"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 270,
+  "fields": {
+    "outfit": 48,
+    "item": 142,
+    "slot_type": "outer"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 271,
+  "fields": {
+    "outfit": 49,
+    "item": 197,
+    "slot_type": "dress"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 272,
+  "fields": {
+    "outfit": 49,
+    "item": 128,
+    "slot_type": "shoes"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 273,
+  "fields": {
+    "outfit": 49,
+    "item": 198,
+    "slot_type": "bag"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 274,
+  "fields": {
+    "outfit": 49,
+    "item": 218,
+    "slot_type": "accessory"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 275,
+  "fields": {
+    "outfit": 49,
+    "item": 170,
+    "slot_type": "hijab"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 276,
+  "fields": {
+    "outfit": 49,
+    "item": 144,
+    "slot_type": "outer"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 277,
+  "fields": {
+    "outfit": 50,
+    "item": 205,
+    "slot_type": "dress"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 278,
+  "fields": {
+    "outfit": 50,
+    "item": 128,
+    "slot_type": "shoes"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 279,
+  "fields": {
+    "outfit": 50,
+    "item": 209,
+    "slot_type": "bag"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 280,
+  "fields": {
+    "outfit": 50,
+    "item": 218,
+    "slot_type": "accessory"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 281,
+  "fields": {
+    "outfit": 50,
+    "item": 166,
+    "slot_type": "hijab"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 282,
+  "fields": {
+    "outfit": 50,
+    "item": 148,
+    "slot_type": "outer"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 283,
+  "fields": {
+    "outfit": 51,
+    "item": 204,
+    "slot_type": "top"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 284,
+  "fields": {
+    "outfit": 51,
+    "item": 199,
+    "slot_type": "bottom"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 285,
+  "fields": {
+    "outfit": 51,
+    "item": 123,
+    "slot_type": "shoes"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 286,
+  "fields": {
+    "outfit": 51,
+    "item": 119,
+    "slot_type": "bag"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 287,
+  "fields": {
+    "outfit": 51,
+    "item": 73,
+    "slot_type": "accessory"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 288,
+  "fields": {
+    "outfit": 51,
+    "item": 135,
+    "slot_type": "hijab"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 289,
+  "fields": {
+    "outfit": 52,
+    "item": 158,
+    "slot_type": "dress"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 290,
+  "fields": {
+    "outfit": 52,
+    "item": 134,
+    "slot_type": "shoes"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 291,
+  "fields": {
+    "outfit": 52,
+    "item": 119,
+    "slot_type": "bag"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 292,
+  "fields": {
+    "outfit": 52,
+    "item": 200,
+    "slot_type": "accessory"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 293,
+  "fields": {
+    "outfit": 52,
+    "item": 166,
+    "slot_type": "hijab"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 294,
+  "fields": {
+    "outfit": 53,
+    "item": 231,
+    "slot_type": "top"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 295,
+  "fields": {
+    "outfit": 53,
+    "item": 187,
+    "slot_type": "bottom"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 296,
+  "fields": {
+    "outfit": 53,
+    "item": 125,
+    "slot_type": "shoes"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 297,
+  "fields": {
+    "outfit": 53,
+    "item": 114,
+    "slot_type": "bag"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 298,
+  "fields": {
+    "outfit": 53,
+    "item": 72,
+    "slot_type": "accessory"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 299,
+  "fields": {
+    "outfit": 53,
+    "item": 166,
+    "slot_type": "hijab"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 300,
+  "fields": {
+    "outfit": 54,
+    "item": 231,
+    "slot_type": "top"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 301,
+  "fields": {
+    "outfit": 54,
+    "item": 199,
+    "slot_type": "bottom"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 302,
+  "fields": {
+    "outfit": 54,
+    "item": 123,
+    "slot_type": "shoes"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 303,
+  "fields": {
+    "outfit": 54,
+    "item": 119,
+    "slot_type": "bag"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 304,
+  "fields": {
+    "outfit": 54,
+    "item": 177,
+    "slot_type": "hijab"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 305,
+  "fields": {
+    "outfit": 55,
+    "item": 178,
+    "slot_type": "top"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 306,
+  "fields": {
+    "outfit": 55,
+    "item": 199,
+    "slot_type": "bottom"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 307,
+  "fields": {
+    "outfit": 55,
+    "item": 132,
+    "slot_type": "shoes"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 308,
+  "fields": {
+    "outfit": 55,
+    "item": 112,
+    "slot_type": "bag"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 309,
+  "fields": {
+    "outfit": 55,
+    "item": 77,
+    "slot_type": "accessory"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 310,
+  "fields": {
+    "outfit": 55,
+    "item": 166,
+    "slot_type": "hijab"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 311,
+  "fields": {
+    "outfit": 56,
+    "item": 158,
+    "slot_type": "dress"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 312,
+  "fields": {
+    "outfit": 56,
+    "item": 126,
+    "slot_type": "shoes"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 313,
+  "fields": {
+    "outfit": 56,
+    "item": 121,
+    "slot_type": "bag"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 314,
+  "fields": {
+    "outfit": 56,
+    "item": 135,
+    "slot_type": "hijab"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 315,
+  "fields": {
+    "outfit": 56,
+    "item": 144,
+    "slot_type": "outer"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 316,
+  "fields": {
+    "outfit": 57,
+    "item": 197,
+    "slot_type": "dress"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 317,
+  "fields": {
+    "outfit": 57,
+    "item": 128,
+    "slot_type": "shoes"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 318,
+  "fields": {
+    "outfit": 57,
+    "item": 221,
+    "slot_type": "bag"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 319,
+  "fields": {
+    "outfit": 57,
+    "item": 73,
+    "slot_type": "accessory"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 320,
+  "fields": {
+    "outfit": 57,
+    "item": 177,
+    "slot_type": "hijab"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 321,
+  "fields": {
+    "outfit": 57,
+    "item": 142,
+    "slot_type": "outer"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 322,
+  "fields": {
+    "outfit": 58,
+    "item": 197,
+    "slot_type": "dress"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 323,
+  "fields": {
+    "outfit": 58,
+    "item": 206,
+    "slot_type": "shoes"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 324,
+  "fields": {
+    "outfit": 58,
+    "item": 114,
+    "slot_type": "bag"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 325,
+  "fields": {
+    "outfit": 58,
+    "item": 75,
+    "slot_type": "accessory"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 326,
+  "fields": {
+    "outfit": 58,
+    "item": 175,
+    "slot_type": "hijab"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 327,
+  "fields": {
+    "outfit": 58,
+    "item": 145,
+    "slot_type": "outer"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 328,
+  "fields": {
+    "outfit": 59,
+    "item": 156,
+    "slot_type": "dress"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 329,
+  "fields": {
+    "outfit": 59,
+    "item": 206,
+    "slot_type": "shoes"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 330,
+  "fields": {
+    "outfit": 59,
+    "item": 225,
+    "slot_type": "bag"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 331,
+  "fields": {
+    "outfit": 59,
+    "item": 166,
+    "slot_type": "hijab"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 332,
+  "fields": {
+    "outfit": 59,
+    "item": 142,
+    "slot_type": "outer"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 333,
+  "fields": {
+    "outfit": 60,
+    "item": 203,
+    "slot_type": "dress"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 334,
+  "fields": {
+    "outfit": 60,
+    "item": 226,
+    "slot_type": "shoes"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 335,
+  "fields": {
+    "outfit": 60,
+    "item": 225,
+    "slot_type": "bag"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 336,
+  "fields": {
+    "outfit": 60,
+    "item": 76,
+    "slot_type": "accessory"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 337,
+  "fields": {
+    "outfit": 60,
+    "item": 177,
+    "slot_type": "hijab"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 338,
+  "fields": {
+    "outfit": 60,
+    "item": 142,
+    "slot_type": "outer"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 339,
+  "fields": {
+    "outfit": 61,
+    "item": 162,
+    "slot_type": "dress"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 340,
+  "fields": {
+    "outfit": 61,
+    "item": 212,
+    "slot_type": "shoes"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 341,
+  "fields": {
+    "outfit": 61,
+    "item": 208,
+    "slot_type": "bag"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 342,
+  "fields": {
+    "outfit": 61,
+    "item": 73,
+    "slot_type": "accessory"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 343,
+  "fields": {
+    "outfit": 61,
+    "item": 170,
+    "slot_type": "hijab"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 344,
+  "fields": {
+    "outfit": 61,
+    "item": 142,
+    "slot_type": "outer"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 345,
+  "fields": {
+    "outfit": 62,
+    "item": 162,
+    "slot_type": "dress"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 346,
+  "fields": {
+    "outfit": 62,
+    "item": 140,
+    "slot_type": "shoes"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 347,
+  "fields": {
+    "outfit": 62,
+    "item": 112,
+    "slot_type": "bag"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 348,
+  "fields": {
+    "outfit": 62,
+    "item": 74,
+    "slot_type": "accessory"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 349,
+  "fields": {
+    "outfit": 62,
+    "item": 166,
+    "slot_type": "hijab"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 350,
+  "fields": {
+    "outfit": 62,
+    "item": 144,
+    "slot_type": "outer"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 351,
+  "fields": {
+    "outfit": 63,
+    "item": 154,
+    "slot_type": "dress"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 352,
+  "fields": {
+    "outfit": 63,
+    "item": 212,
+    "slot_type": "shoes"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 353,
+  "fields": {
+    "outfit": 63,
+    "item": 225,
+    "slot_type": "bag"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 354,
+  "fields": {
+    "outfit": 63,
+    "item": 135,
+    "slot_type": "hijab"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 355,
+  "fields": {
+    "outfit": 63,
+    "item": 142,
+    "slot_type": "outer"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 356,
+  "fields": {
+    "outfit": 64,
+    "item": 156,
+    "slot_type": "dress"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 357,
+  "fields": {
+    "outfit": 64,
+    "item": 126,
+    "slot_type": "shoes"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 358,
+  "fields": {
+    "outfit": 64,
+    "item": 209,
+    "slot_type": "bag"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 359,
+  "fields": {
+    "outfit": 64,
+    "item": 135,
+    "slot_type": "hijab"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 360,
+  "fields": {
+    "outfit": 64,
+    "item": 148,
+    "slot_type": "outer"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 361,
+  "fields": {
+    "outfit": 65,
+    "item": 162,
+    "slot_type": "dress"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 362,
+  "fields": {
+    "outfit": 65,
+    "item": 137,
+    "slot_type": "shoes"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 363,
+  "fields": {
+    "outfit": 65,
+    "item": 228,
+    "slot_type": "bag"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 364,
+  "fields": {
+    "outfit": 65,
+    "item": 73,
+    "slot_type": "accessory"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 365,
+  "fields": {
+    "outfit": 65,
+    "item": 175,
+    "slot_type": "hijab"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 366,
+  "fields": {
+    "outfit": 65,
+    "item": 148,
+    "slot_type": "outer"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 367,
+  "fields": {
+    "outfit": 66,
+    "item": 197,
+    "slot_type": "dress"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 368,
+  "fields": {
+    "outfit": 66,
+    "item": 126,
+    "slot_type": "shoes"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 369,
+  "fields": {
+    "outfit": 66,
+    "item": 209,
+    "slot_type": "bag"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 370,
+  "fields": {
+    "outfit": 66,
+    "item": 73,
+    "slot_type": "accessory"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 371,
+  "fields": {
+    "outfit": 66,
+    "item": 135,
+    "slot_type": "hijab"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 372,
+  "fields": {
+    "outfit": 66,
+    "item": 145,
+    "slot_type": "outer"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 373,
+  "fields": {
+    "outfit": 67,
+    "item": 156,
+    "slot_type": "dress"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 374,
+  "fields": {
+    "outfit": 67,
+    "item": 128,
+    "slot_type": "shoes"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 375,
+  "fields": {
+    "outfit": 67,
+    "item": 121,
+    "slot_type": "bag"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 376,
+  "fields": {
+    "outfit": 67,
+    "item": 73,
+    "slot_type": "accessory"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 377,
+  "fields": {
+    "outfit": 67,
+    "item": 166,
+    "slot_type": "hijab"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 378,
+  "fields": {
+    "outfit": 67,
+    "item": 148,
+    "slot_type": "outer"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 379,
+  "fields": {
+    "outfit": 68,
+    "item": 197,
+    "slot_type": "dress"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 380,
+  "fields": {
+    "outfit": 68,
+    "item": 126,
+    "slot_type": "shoes"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 381,
+  "fields": {
+    "outfit": 68,
+    "item": 209,
+    "slot_type": "bag"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 382,
+  "fields": {
+    "outfit": 68,
+    "item": 75,
+    "slot_type": "accessory"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 383,
+  "fields": {
+    "outfit": 68,
+    "item": 166,
+    "slot_type": "hijab"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 384,
+  "fields": {
+    "outfit": 68,
+    "item": 144,
+    "slot_type": "outer"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 385,
+  "fields": {
+    "outfit": 69,
+    "item": 203,
+    "slot_type": "dress"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 386,
+  "fields": {
+    "outfit": 69,
+    "item": 140,
+    "slot_type": "shoes"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 387,
+  "fields": {
+    "outfit": 69,
+    "item": 225,
+    "slot_type": "bag"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 388,
+  "fields": {
+    "outfit": 69,
+    "item": 75,
+    "slot_type": "accessory"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 389,
+  "fields": {
+    "outfit": 69,
+    "item": 170,
+    "slot_type": "hijab"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 390,
+  "fields": {
+    "outfit": 69,
+    "item": 145,
+    "slot_type": "outer"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 391,
+  "fields": {
+    "outfit": 70,
+    "item": 156,
+    "slot_type": "dress"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 392,
+  "fields": {
+    "outfit": 70,
+    "item": 223,
+    "slot_type": "shoes"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 393,
+  "fields": {
+    "outfit": 70,
+    "item": 209,
+    "slot_type": "bag"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 394,
+  "fields": {
+    "outfit": 70,
+    "item": 166,
+    "slot_type": "hijab"
+  }
+},
+{
+  "model": "wardrobe.outfititem",
+  "pk": 395,
+  "fields": {
+    "outfit": 70,
+    "item": 145,
+    "slot_type": "outer"
+  }
+},
+{
+  "model": "wardrobe.feedback",
+  "pk": 1,
+  "fields": {
+    "outfit": 25,
+    "user": 1,
+    "rating": 5,
+    "comment": "love it",
+    "created_at": "2026-12-07T16:48:25.303Z"
+  }
+}
+]

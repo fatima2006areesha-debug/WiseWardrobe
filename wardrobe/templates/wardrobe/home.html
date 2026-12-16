@@ -1,0 +1,9 @@
+{% extends 'wardrobe/base.html' %}{% load static %}{% block content %}
+<div class="hero"><div><h1>WiseWardrobe</h1><p style="font-size:20px;font-style:italic;color:#e9c9cf">Dress smarter with what you already own.</p>
+<p>Upload your clothes, pick an occasion (or just describe it) and get a complete, colour-matched outfit.</p>
+{% if user.is_authenticated %}<a class="btn gold" href="{% url 'stylist' %}">Style me now</a>{% else %}<a class="btn gold" href="{% url 'register' %}">Get started</a> <a class="btn" href="{% url 'login' %}">Login</a>{% endif %}</div>
+<img src="{% static 'img/image25.png' %}"></div>
+<div class="row"><div class="card dark"><h3>Digital Wardrobe</h3>Upload items; AI detects colour and category (editable).</div>
+<div class="card dark"><h3>Two Ways to Ask</h3>Pick an occasion or describe the outfit in text.</div>
+<div class="card dark"><h3>Smart Matching</h3>Colour + occasion rules build a complete look.</div>
+<div class="card dark"><h3>Visual Preview</h3>See the recommended look as an image.</div></div>{% endblock %}

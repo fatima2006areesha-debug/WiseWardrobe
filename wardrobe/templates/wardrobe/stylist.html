@@ -1,0 +1,3 @@
+{% extends 'wardrobe/base.html' %}{% block content %}<h1>Style Me</h1><p class="sub">Pick an occasion, or tell me what you want in your own words.</p>
+<form class="card" method="post" style="max-width:560px">{% csrf_token %}<label>Occasion</label><select name="occasion"><option value="">- choose -</option>{% for o in occasions %}<option value="{{ o.pk }}">{{ o.name }}</option>{% endfor %}</select>
+<label>Or describe it</label><input name="text" placeholder="e.g. a simple university outfit in black"><button class="btn gold">Create my look</button></form>{% endblock %}

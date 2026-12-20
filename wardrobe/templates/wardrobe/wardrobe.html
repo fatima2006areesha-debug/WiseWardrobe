@@ -1,0 +1,7 @@
+{% extends 'wardrobe/base.html' %}{% block content %}<h1>My Wardrobe</h1><p class="sub">{{ items|length }} item(s). Check the detected category &amp; colour and correct if needed.</p>
+<p><a class="btn small gold" href="{% url 'upload' %}">+ Add items</a> <a class="btn small" href="{% url 'wardrobe' %}">All</a><form method="post" action="{% url 'recolor' %}" style="display:inline">{% csrf_token %}<button class="btn small" style="background:#999">Re-check colours</button></form>{% for k,v in slots %} <a class="btn small" href="?cat={{ k }}">{{ v }}</a>{% endfor %}</p>
+<div class="grid">{% for i in items %}<div class="card item"><img src="{{ i.image.url }}"><b>{{ i.name }}</b>
+<span class="tag" {% if i.category.slot == 'none' %}style="background:#c0392b;color:#fff"{% endif %}>{{ i.category.name }}{% if i.category.slot == 'none' %} - please set{% endif %}</span><span class="tag"><span class="dot" style="background:{{ i.color_hex }}"></span> {{ i.color_family }}</span>
+<p><a class="btn small" href="{% url 'item_edit' i.pk %}">Edit</a>
+<form method="post" action="{% url 'item_delete' i.pk %}" style="display:inline" onsubmit="return confirm('Delete this item?')">{% csrf_token %}<button class="btn small" style="background:#999">Delete</button></form></p></div>
+{% empty %}<div class="card">Your wardrobe is empty. <a href="{% url 'upload' %}">Upload your first items</a>.</div>{% endfor %}</div>{% endblock %}

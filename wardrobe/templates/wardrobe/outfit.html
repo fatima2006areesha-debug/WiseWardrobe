@@ -1,6 +1,0 @@
-{% extends 'wardrobe/base.html' %}{% block content %}<h1>{{ o.name }}</h1><p class="sub">{% if o.request_text %}“{{ o.request_text }}”{% endif %}</p>
-<div class="row outfit"><div class="card">{% if o.preview %}<img class="pv" src="{{ o.preview.url }}">{% else %}<p>Preview unavailable.</p>{% endif %}</div>
-<div class="card"><div class="score">{{ o.match_score }}% match</div>{% for p in o.parts.all %}<div class="pill"><img src="{{ p.item.image.url }}"><div><b>{{ p.item.name }}</b><br><span class="tag">{{ p.slot_type }}</span><span class="tag">{{ p.item.color_family }}</span></div></div>{% endfor %}
-<form method="post" action="{% url 'outfit_another' o.pk %}" style="display:inline">{% csrf_token %}<button class="btn">Another one</button></form>
-<form method="post" action="{% url 'outfit_save' o.pk %}" style="display:inline">{% csrf_token %}<button class="btn gold">{% if o.is_saved %}★ Saved{% else %}☆ Save{% endif %}</button></form>
-<hr><form method="post" action="{% url 'outfit_rate' o.pk %}">{% csrf_token %}<label>Rate this look</label><select name="rating"><option>5</option><option>4</option><option>3</option><option>2</option><option>1</option></select><input name="comment" placeholder="Comment (optional)"><button class="btn small">Send</button></form></div></div>{% endblock %}

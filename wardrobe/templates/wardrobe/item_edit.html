@@ -1,8 +1,0 @@
-{% extends 'wardrobe/base.html' %}{% block content %}<h1>Edit item</h1><form class="card" method="post" style="max-width:520px">{% csrf_token %}
-<img src="{{ it.image.url }}" style="height:160px;border-radius:10px"><br>
-<label>Name</label><input name="name" value="{{ it.name }}"><label>Category</label><select name="category">{% for c in cats %}<option value="{{ c.pk }}" {% if c == it.category %}selected{% endif %}>{{ c.name }}</option>{% endfor %}</select>
-<label>Main colour</label><select name="color_family">{% for f in families %}<option {% if f == it.color_family %}selected{% endif %}>{{ f }}</option>{% endfor %}</select>
-<input type="hidden" name="color_hex" value="{{ it.color_hex }}">
-<label>Pattern</label><select name="pattern"><option value="plain" {% if it.pattern == 'plain' %}selected{% endif %}>Plain</option><option value="printed" {% if it.pattern == 'printed' %}selected{% endif %}>Printed</option></select>
-<label>Season</label><select name="season"><option value="all">All seasons</option><option value="summer" {% if it.season == 'summer' %}selected{% endif %}>Summer</option><option value="winter" {% if it.season == 'winter' %}selected{% endif %}>Winter</option></select>
-<label>Formality (1 casual - 5 formal)</label><input type="number" name="formality" min="1" max="5" value="{{ it.formality }}"><button class="btn">Save</button></form>{% endblock %}

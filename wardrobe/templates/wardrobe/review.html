@@ -1,0 +1,5 @@
+{% extends 'wardrobe/base.html' %}{% block content %}<h1>Check your new items</h1><p class="sub">Confirm the category and main colour for each item, then press Save all. (Quick step, makes outfits much better.)</p>
+<form method="post">{% csrf_token %}<div class="grid">{% for i in items %}<div class="card item"><img src="{{ i.image.url }}"><b>{{ i.name }}</b>
+<label>Category</label><select name="cat_{{ i.id }}">{% for c in cats %}<option value="{{ c.pk }}" {% if c == i.category %}selected{% endif %}>{{ c.name }}</option>{% endfor %}</select>
+<label>Main colour</label><select name="fam_{{ i.id }}">{% for f in families %}<option {% if f == i.color_family %}selected{% endif %}>{{ f }}</option>{% endfor %}</select></div>{% endfor %}</div>
+<button class="btn gold">Save all</button></form>{% endblock %}
